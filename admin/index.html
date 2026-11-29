@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Auraq 관리자</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="top">
+  <div class="inner">
+    <div><strong>Auraq 관리자</strong><span class="muted"> · 내용을 고치고 [GitHub에 저장]을 누르세요</span></div>
+    <a class="link" href="../" target="_blank" rel="noopener">사이트 보기 ↗</a>
+  </div>
+</header>
+
+<main class="inner" id="app" aria-live="polite">
+  <p class="muted">불러오는 중…</p>
+</main>
+
+<div class="bar">
+  <div class="inner bar-in">
+    <span id="state" class="muted">변경 없음</span>
+    <div class="bar-actions">
+      <select id="previewPick" aria-label="미리보기 대상">
+        <option value="index.html">메인 (한국어)</option>
+        <option value="en/index.html">메인 (English)</option>
+        <option value="ja/index.html">메인 (日本語)</option>
+        <option value="zh/index.html">메인 (简体中文)</option>
+        <option value="es/index.html">메인 (Español)</option>
+        <option value="privacy.html">개인정보 처리방침</option>
+        <option value="terms.html">이용약관</option>
+      </select>
+      <button type="button" id="btnPreview" class="btn">미리보기</button>
+      <button type="button" id="btnBackup" class="btn">백업 다운로드</button>
+      <button type="button" id="btnSave" class="btn primary">GitHub에 저장</button>
+    </div>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="../assets/render.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

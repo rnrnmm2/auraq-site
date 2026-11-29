@@ -1,0 +1,18 @@
+# AI 검색·답변 봇을 포함해 모든 봇의 접근을 허용합니다. (관리자 페이지만 제외)
+User-agent: *
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+
+# 사이트 주소가 비어 있어 Sitemap 줄을 넣지 못했습니다. 관리자 > 사이트 설정에서 주소를 입력하세요.
