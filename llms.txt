@@ -41,12 +41,12 @@ A. 내게 맞는 직업을 소개하고, 본인의 특성에 맞는 직업 상�
 A. 이메일 rnrnmm2@gmail.com 또는 텔레그램 @qpxm5 로 문의할 수 있습니다.
 
 ## Languages / 언어별 페이지
-- [한국어](./)
-- [English](en/)
-- [日本語](ja/)
-- [简体中文](zh/)
-- [Español](es/)
+- [한국어](https://rnrnmm2.github.io/auraq-site/)
+- [English](https://rnrnmm2.github.io/auraq-site/en/)
+- [日本語](https://rnrnmm2.github.io/auraq-site/ja/)
+- [简体中文](https://rnrnmm2.github.io/auraq-site/zh/)
+- [Español](https://rnrnmm2.github.io/auraq-site/es/)
 
 ## 기타 페이지
-- [개인정보 처리방침](privacy.html) (한국어)
-- [이용약관](terms.html) (한국어)
+- [개인정보 처리방침](https://rnrnmm2.github.io/auraq-site/privacy.html) (한국어)
+- [이용약관](https://rnrnmm2.github.io/auraq-site/terms.html) (한국어)

@@ -1,6 +1,6 @@
 {
   "site": {
-    "url": "",
+    "url": "https://rnrnmm2.github.io/auraq-site",
     "headHtml": ""
   },
   "company": {
@@ -52,17 +52,72 @@
         "contactDesc": "개발·제휴·콘텐츠·커리어 상담 등 어떤 문의든 아래 연락처로 보내 주세요."
       },
       "services": [
-        { "tag": "Development", "title": "앱·웹·프로그램 개발과 유통", "desc": "어플리케이션, 웹, 프로그램을 개발하고 유통까지 이어지도록 만듭니다.", "items": ["어플리케이션 개발", "웹사이트·웹 서비스 개발", "PC 프로그램 개발", "개발물 유통"] },
-        { "tag": "Career", "title": "커리어 상담", "desc": "나에게 맞는 일과 준비 방법을 찾을 수 있도록 안내합니다.", "items": ["내게 맞는 직업 소개", "본인 특성에 맞는 직업 상담", "알맞은 자격증 소개"] },
-        { "tag": "Management", "title": "시스템·채널 관리", "desc": "시스템과 온라인 채널을 체계적으로 관리하고 운영합니다.", "items": ["시스템 관리", "유튜브 관리", "SNS 관리", "부업 관리"] },
-        { "tag": "Content & Entertainment", "title": "콘텐츠·엔터테인먼트", "desc": "음악, 캐릭터, 출판 등 콘텐츠를 제작하고 엔터테인먼트와 MCN 사업을 운영합니다.", "items": ["음반 제작", "이모티콘 제작", "도서 출판", "엔터테인먼트", "MCN 사업"] }
+        {
+          "tag": "Development",
+          "title": "앱·웹·프로그램 개발과 유통",
+          "desc": "어플리케이션, 웹, 프로그램을 개발하고 유통까지 이어지도록 만듭니다.",
+          "items": [
+            "어플리케이션 개발",
+            "웹사이트·웹 서비스 개발",
+            "PC 프로그램 개발",
+            "개발물 유통"
+          ]
+        },
+        {
+          "tag": "Career",
+          "title": "커리어 상담",
+          "desc": "나에게 맞는 일과 준비 방법을 찾을 수 있도록 안내합니다.",
+          "items": [
+            "내게 맞는 직업 소개",
+            "본인 특성에 맞는 직업 상담",
+            "알맞은 자격증 소개"
+          ]
+        },
+        {
+          "tag": "Management",
+          "title": "시스템·채널 관리",
+          "desc": "시스템과 온라인 채널을 체계적으로 관리하고 운영합니다.",
+          "items": [
+            "시스템 관리",
+            "유튜브 관리",
+            "SNS 관리",
+            "부업 관리"
+          ]
+        },
+        {
+          "tag": "Content & Entertainment",
+          "title": "콘텐츠·엔터테인먼트",
+          "desc": "음악, 캐릭터, 출판 등 콘텐츠를 제작하고 엔터테인먼트와 MCN 사업을 운영합니다.",
+          "items": [
+            "음반 제작",
+            "이모티콘 제작",
+            "도서 출판",
+            "엔터테인먼트",
+            "MCN 사업"
+          ]
+        }
       ],
       "faq": [
-        { "q": "Auraq(오라크)는 어떤 회사인가요?", "a": "Auraq(오라크)는 앱·웹·프로그램 개발과 유통, 커리어 상담, 시스템·SNS 관리, 음반·이모티콘·도서 등 콘텐츠 제작과 엔터테인먼트·MCN 사업을 하는 올라운더 기업입니다." },
-        { "q": "Auraq라는 이름은 무슨 뜻인가요?", "a": "Aura(고유의 빛, 에너지, 압도적 존재감)와 Quake(지진, 거대한 지각변동, 파급력)를 합친 이름입니다. 요란한 소음 없이 탄탄한 본질로 시장의 판도를 뒤흔든다는 철학을 담고 있습니다." },
-        { "q": "Auraq는 어떤 사업을 하나요?", "a": "어플리케이션·웹·프로그램 개발과 유통, 직업 소개와 상담 등 커리어 지원, 시스템·유튜브·SNS·부업 관리, 음반 제작·이모티콘 제작·도서 출판, 엔터테인먼트와 MCN 사업을 운영합니다." },
-        { "q": "커리어 상담에서는 무엇을 해 주나요?", "a": "내게 맞는 직업을 소개하고, 본인의 특성에 맞는 직업 상담을 하며, 알맞은 자격증을 소개합니다." },
-        { "q": "문의는 어떻게 하나요?", "a": "이메일 rnrnmm2@gmail.com 또는 텔레그램 @qpxm5 로 문의할 수 있습니다." }
+        {
+          "q": "Auraq(오라크)는 어떤 회사인가요?",
+          "a": "Auraq(오라크)는 앱·웹·프로그램 개발과 유통, 커리어 상담, 시스템·SNS 관리, 음반·이모티콘·도서 등 콘텐츠 제작과 엔터테인먼트·MCN 사업을 하는 올라운더 기업입니다."
+        },
+        {
+          "q": "Auraq라는 이름은 무슨 뜻인가요?",
+          "a": "Aura(고유의 빛, 에너지, 압도적 존재감)와 Quake(지진, 거대한 지각변동, 파급력)를 합친 이름입니다. 요란한 소음 없이 탄탄한 본질로 시장의 판도를 뒤흔든다는 철학을 담고 있습니다."
+        },
+        {
+          "q": "Auraq는 어떤 사업을 하나요?",
+          "a": "어플리케이션·웹·프로그램 개발과 유통, 직업 소개와 상담 등 커리어 지원, 시스템·유튜브·SNS·부업 관리, 음반 제작·이모티콘 제작·도서 출판, 엔터테인먼트와 MCN 사업을 운영합니다."
+        },
+        {
+          "q": "커리어 상담에서는 무엇을 해 주나요?",
+          "a": "내게 맞는 직업을 소개하고, 본인의 특성에 맞는 직업 상담을 하며, 알맞은 자격증을 소개합니다."
+        },
+        {
+          "q": "문의는 어떻게 하나요?",
+          "a": "이메일 rnrnmm2@gmail.com 또는 텔레그램 @qpxm5 로 문의할 수 있습니다."
+        }
       ]
     },
     "en": {
@@ -101,17 +156,72 @@
         "contactDesc": "Whether it is development, partnership, content or career consulting, send us a message through the contacts below."
       },
       "services": [
-        { "tag": "Development", "title": "App, Web & Software Development and Distribution", "desc": "We develop applications, websites and programs, and carry them through to distribution.", "items": ["Application development", "Website and web service development", "PC software development", "Distribution of what we build"] },
-        { "tag": "Career", "title": "Career Consulting", "desc": "We help you find the work that suits you and how to prepare for it.", "items": ["Job introductions that fit you", "Career counseling based on your strengths", "Recommendations for suitable certifications"] },
-        { "tag": "Management", "title": "System & Channel Management", "desc": "We manage and run systems and online channels in an organized way.", "items": ["System management", "YouTube management", "SNS management", "Side-business management"] },
-        { "tag": "Content & Entertainment", "title": "Content & Entertainment", "desc": "We produce content such as music, characters and books, and run entertainment and MCN business.", "items": ["Music album production", "Emoticon production", "Book publishing", "Entertainment", "MCN business"] }
+        {
+          "tag": "Development",
+          "title": "App, Web & Software Development and Distribution",
+          "desc": "We develop applications, websites and programs, and carry them through to distribution.",
+          "items": [
+            "Application development",
+            "Website and web service development",
+            "PC software development",
+            "Distribution of what we build"
+          ]
+        },
+        {
+          "tag": "Career",
+          "title": "Career Consulting",
+          "desc": "We help you find the work that suits you and how to prepare for it.",
+          "items": [
+            "Job introductions that fit you",
+            "Career counseling based on your strengths",
+            "Recommendations for suitable certifications"
+          ]
+        },
+        {
+          "tag": "Management",
+          "title": "System & Channel Management",
+          "desc": "We manage and run systems and online channels in an organized way.",
+          "items": [
+            "System management",
+            "YouTube management",
+            "SNS management",
+            "Side-business management"
+          ]
+        },
+        {
+          "tag": "Content & Entertainment",
+          "title": "Content & Entertainment",
+          "desc": "We produce content such as music, characters and books, and run entertainment and MCN business.",
+          "items": [
+            "Music album production",
+            "Emoticon production",
+            "Book publishing",
+            "Entertainment",
+            "MCN business"
+          ]
+        }
       ],
       "faq": [
-        { "q": "What kind of company is Auraq (오라크)?", "a": "Auraq (오라크) is an all-round company that does app, web and software development and distribution, career consulting, system and SNS channel management, content production such as music albums, emoticons and books, and entertainment and MCN business." },
-        { "q": "What does the name Auraq mean?", "a": "It combines Aura (one's own light, energy and commanding presence) and Quake (earthquake, a massive seismic shift and far-reaching impact). It carries our philosophy of shaking up the market with a solid core rather than loud noise." },
-        { "q": "What business does Auraq do?", "a": "We run application, web and software development and distribution; career support such as job introductions and counseling; management of systems, YouTube, SNS and side businesses; music album, emoticon and book production; and entertainment and MCN business." },
-        { "q": "What does career consulting include?", "a": "We introduce jobs that fit you, provide career counseling based on your characteristics, and recommend suitable certifications." },
-        { "q": "How can I contact you?", "a": "You can contact us by email at rnrnmm2@gmail.com or on Telegram at @qpxm5." }
+        {
+          "q": "What kind of company is Auraq (오라크)?",
+          "a": "Auraq (오라크) is an all-round company that does app, web and software development and distribution, career consulting, system and SNS channel management, content production such as music albums, emoticons and books, and entertainment and MCN business."
+        },
+        {
+          "q": "What does the name Auraq mean?",
+          "a": "It combines Aura (one's own light, energy and commanding presence) and Quake (earthquake, a massive seismic shift and far-reaching impact). It carries our philosophy of shaking up the market with a solid core rather than loud noise."
+        },
+        {
+          "q": "What business does Auraq do?",
+          "a": "We run application, web and software development and distribution; career support such as job introductions and counseling; management of systems, YouTube, SNS and side businesses; music album, emoticon and book production; and entertainment and MCN business."
+        },
+        {
+          "q": "What does career consulting include?",
+          "a": "We introduce jobs that fit you, provide career counseling based on your characteristics, and recommend suitable certifications."
+        },
+        {
+          "q": "How can I contact you?",
+          "a": "You can contact us by email at rnrnmm2@gmail.com or on Telegram at @qpxm5."
+        }
       ]
     },
     "ja": {
@@ -150,17 +260,72 @@
         "contactDesc": "開発・提携・コンテンツ・キャリア相談など、どのようなご相談も下記の連絡先までお送りください。"
       },
       "services": [
-        { "tag": "Development", "title": "アプリ・Web・プログラムの開発と流通", "desc": "アプリケーション、Web、プログラムを開発し、流通までつなげます。", "items": ["アプリケーション開発", "Webサイト・Webサービス開発", "PCプログラム開発", "開発物の流通"] },
-        { "tag": "Career", "title": "キャリア相談", "desc": "自分に合った仕事と準備の方法を見つけられるようご案内します。", "items": ["自分に合った職業の紹介", "特性に合わせた職業相談", "適した資格のご紹介"] },
-        { "tag": "Management", "title": "システム・チャンネル管理", "desc": "システムとオンラインチャンネルを体系的に管理・運営します。", "items": ["システム管理", "YouTube管理", "SNS管理", "副業管理"] },
-        { "tag": "Content & Entertainment", "title": "コンテンツ・エンターテインメント", "desc": "音楽、キャラクター、出版などのコンテンツを制作し、エンターテインメントとMCN事業を運営します。", "items": ["音盤制作", "スタンプ制作", "書籍出版", "エンターテインメント", "MCN事業"] }
+        {
+          "tag": "Development",
+          "title": "アプリ・Web・プログラムの開発と流通",
+          "desc": "アプリケーション、Web、プログラムを開発し、流通までつなげます。",
+          "items": [
+            "アプリケーション開発",
+            "Webサイト・Webサービス開発",
+            "PCプログラム開発",
+            "開発物の流通"
+          ]
+        },
+        {
+          "tag": "Career",
+          "title": "キャリア相談",
+          "desc": "自分に合った仕事と準備の方法を見つけられるようご案内します。",
+          "items": [
+            "自分に合った職業の紹介",
+            "特性に合わせた職業相談",
+            "適した資格のご紹介"
+          ]
+        },
+        {
+          "tag": "Management",
+          "title": "システム・チャンネル管理",
+          "desc": "システムとオンラインチャンネルを体系的に管理・運営します。",
+          "items": [
+            "システム管理",
+            "YouTube管理",
+            "SNS管理",
+            "副業管理"
+          ]
+        },
+        {
+          "tag": "Content & Entertainment",
+          "title": "コンテンツ・エンターテインメント",
+          "desc": "音楽、キャラクター、出版などのコンテンツを制作し、エンターテインメントとMCN事業を運営します。",
+          "items": [
+            "音盤制作",
+            "スタンプ制作",
+            "書籍出版",
+            "エンターテインメント",
+            "MCN事業"
+          ]
+        }
       ],
       "faq": [
-        { "q": "Auraq(オラク)はどのような会社ですか?", "a": "Auraq(オラク)は、アプリ・Web・プログラムの開発と流通、キャリアコンサルティング、システム・SNSチャンネル管理、音盤・スタンプ・書籍などのコンテンツ制作、エンターテインメント・MCN事業を行うオールラウンド企業です。" },
-        { "q": "Auraqという名前にはどんな意味がありますか?", "a": "Aura(固有の光、エネルギー、圧倒的な存在感)とQuake(地震、巨大な地殻変動、波及力)を合わせた名前です。騒がしい音を立てず、確かな本質で市場の勢力図を揺るがすという哲学が込められています。" },
-        { "q": "Auraqはどのような事業を行っていますか?", "a": "アプリ・Web・プログラムの開発と流通、職業紹介や相談などのキャリア支援、システム・YouTube・SNS・副業の管理、音盤・スタンプ・書籍の制作、エンターテインメントとMCN事業を運営しています。" },
-        { "q": "キャリア相談では何をしてもらえますか?", "a": "自分に合った職業の紹介、特性に合わせた職業相談、適した資格のご紹介を行います。" },
-        { "q": "問い合わせはどのようにすればよいですか?", "a": "メール rnrnmm2@gmail.com またはTelegram @qpxm5 までご連絡ください。" }
+        {
+          "q": "Auraq(オラク)はどのような会社ですか?",
+          "a": "Auraq(オラク)は、アプリ・Web・プログラムの開発と流通、キャリアコンサルティング、システム・SNSチャンネル管理、音盤・スタンプ・書籍などのコンテンツ制作、エンターテインメント・MCN事業を行うオールラウンド企業です。"
+        },
+        {
+          "q": "Auraqという名前にはどんな意味がありますか?",
+          "a": "Aura(固有の光、エネルギー、圧倒的な存在感)とQuake(地震、巨大な地殻変動、波及力)を合わせた名前です。騒がしい音を立てず、確かな本質で市場の勢力図を揺るがすという哲学が込められています。"
+        },
+        {
+          "q": "Auraqはどのような事業を行っていますか?",
+          "a": "アプリ・Web・プログラムの開発と流通、職業紹介や相談などのキャリア支援、システム・YouTube・SNS・副業の管理、音盤・スタンプ・書籍の制作、エンターテインメントとMCN事業を運営しています。"
+        },
+        {
+          "q": "キャリア相談では何をしてもらえますか?",
+          "a": "自分に合った職業の紹介、特性に合わせた職業相談、適した資格のご紹介を行います。"
+        },
+        {
+          "q": "問い合わせはどのようにすればよいですか?",
+          "a": "メール rnrnmm2@gmail.com またはTelegram @qpxm5 までご連絡ください。"
+        }
       ]
     },
     "zh": {
@@ -199,17 +364,72 @@
         "contactDesc": "无论是开发、合作、内容还是职业咨询，欢迎通过以下联系方式与我们联系。"
       },
       "services": [
-        { "tag": "Development", "title": "应用·网站·程序的开发与流通", "desc": "开发应用、网站和程序，并延伸到流通环节。", "items": ["应用开发", "网站与网络服务开发", "PC程序开发", "开发成果的流通"] },
-        { "tag": "Career", "title": "职业咨询", "desc": "帮助你找到适合自己的工作，以及相应的准备方式。", "items": ["适合你的职业介绍", "根据个人特点的职业咨询", "适合的资格证书介绍"] },
-        { "tag": "Management", "title": "系统·渠道管理", "desc": "系统化地管理和运营系统与线上渠道。", "items": ["系统管理", "YouTube管理", "社交媒体管理", "副业管理"] },
-        { "tag": "Content & Entertainment", "title": "内容·娱乐", "desc": "制作音乐、角色、出版等内容，并运营娱乐和MCN业务。", "items": ["唱片制作", "表情包制作", "图书出版", "娱乐", "MCN业务"] }
+        {
+          "tag": "Development",
+          "title": "应用·网站·程序的开发与流通",
+          "desc": "开发应用、网站和程序，并延伸到流通环节。",
+          "items": [
+            "应用开发",
+            "网站与网络服务开发",
+            "PC程序开发",
+            "开发成果的流通"
+          ]
+        },
+        {
+          "tag": "Career",
+          "title": "职业咨询",
+          "desc": "帮助你找到适合自己的工作，以及相应的准备方式。",
+          "items": [
+            "适合你的职业介绍",
+            "根据个人特点的职业咨询",
+            "适合的资格证书介绍"
+          ]
+        },
+        {
+          "tag": "Management",
+          "title": "系统·渠道管理",
+          "desc": "系统化地管理和运营系统与线上渠道。",
+          "items": [
+            "系统管理",
+            "YouTube管理",
+            "社交媒体管理",
+            "副业管理"
+          ]
+        },
+        {
+          "tag": "Content & Entertainment",
+          "title": "内容·娱乐",
+          "desc": "制作音乐、角色、出版等内容，并运营娱乐和MCN业务。",
+          "items": [
+            "唱片制作",
+            "表情包制作",
+            "图书出版",
+            "娱乐",
+            "MCN业务"
+          ]
+        }
       ],
       "faq": [
-        { "q": "Auraq(오라크)是一家什么样的公司？", "a": "Auraq(오라크)是一家全能型企业，业务包括应用、网站与程序的开发和流通，职业咨询，系统与社交媒体渠道管理，唱片、表情包、图书等内容制作，以及娱乐和MCN业务。" },
-        { "q": "Auraq这个名字是什么意思？", "a": "它由Aura(独有的光芒、能量、压倒性的存在感)和Quake(地震、巨大的地壳变动、影响力)组合而成，蕴含着不靠喧嚣、而以扎实本质撼动市场格局的理念。" },
-        { "q": "Auraq从事哪些业务？", "a": "我们开展应用、网站与程序的开发和流通，职业介绍与咨询等职业支持，系统、YouTube、社交媒体和副业的管理，唱片、表情包、图书的制作，以及娱乐和MCN业务。" },
-        { "q": "职业咨询包含什么内容？", "a": "介绍适合你的职业，根据个人特点提供职业咨询，并介绍合适的资格证书。" },
-        { "q": "如何联系你们？", "a": "可发送邮件至 rnrnmm2@gmail.com，或通过Telegram联系 @qpxm5。" }
+        {
+          "q": "Auraq(오라크)是一家什么样的公司？",
+          "a": "Auraq(오라크)是一家全能型企业，业务包括应用、网站与程序的开发和流通，职业咨询，系统与社交媒体渠道管理，唱片、表情包、图书等内容制作，以及娱乐和MCN业务。"
+        },
+        {
+          "q": "Auraq这个名字是什么意思？",
+          "a": "它由Aura(独有的光芒、能量、压倒性的存在感)和Quake(地震、巨大的地壳变动、影响力)组合而成，蕴含着不靠喧嚣、而以扎实本质撼动市场格局的理念。"
+        },
+        {
+          "q": "Auraq从事哪些业务？",
+          "a": "我们开展应用、网站与程序的开发和流通，职业介绍与咨询等职业支持，系统、YouTube、社交媒体和副业的管理，唱片、表情包、图书的制作，以及娱乐和MCN业务。"
+        },
+        {
+          "q": "职业咨询包含什么内容？",
+          "a": "介绍适合你的职业，根据个人特点提供职业咨询，并介绍合适的资格证书。"
+        },
+        {
+          "q": "如何联系你们？",
+          "a": "可发送邮件至 rnrnmm2@gmail.com，或通过Telegram联系 @qpxm5。"
+        }
       ]
     },
     "es": {
@@ -248,17 +468,72 @@
         "contactDesc": "Ya sea desarrollo, alianzas, contenidos o consultoría de carrera, escríbenos a través de los siguientes contactos."
       },
       "services": [
-        { "tag": "Development", "title": "Desarrollo y distribución de apps, webs y programas", "desc": "Desarrollamos aplicaciones, sitios web y programas y los llevamos hasta su distribución.", "items": ["Desarrollo de aplicaciones", "Desarrollo de sitios y servicios web", "Desarrollo de programas para PC", "Distribución de lo desarrollado"] },
-        { "tag": "Career", "title": "Consultoría de carrera", "desc": "Te ayudamos a encontrar el trabajo que va contigo y cómo prepararte.", "items": ["Presentación de empleos adecuados para ti", "Orientación profesional según tus características", "Recomendación de certificaciones adecuadas"] },
-        { "tag": "Management", "title": "Gestión de sistemas y canales", "desc": "Gestionamos y operamos sistemas y canales en línea de forma organizada.", "items": ["Gestión de sistemas", "Gestión de YouTube", "Gestión de redes sociales", "Gestión de negocios complementarios"] },
-        { "tag": "Content & Entertainment", "title": "Contenidos y entretenimiento", "desc": "Producimos contenidos como música, personajes y libros, y operamos negocios de entretenimiento y MCN.", "items": ["Producción de discos", "Producción de emoticonos", "Publicación de libros", "Entretenimiento", "Negocio MCN"] }
+        {
+          "tag": "Development",
+          "title": "Desarrollo y distribución de apps, webs y programas",
+          "desc": "Desarrollamos aplicaciones, sitios web y programas y los llevamos hasta su distribución.",
+          "items": [
+            "Desarrollo de aplicaciones",
+            "Desarrollo de sitios y servicios web",
+            "Desarrollo de programas para PC",
+            "Distribución de lo desarrollado"
+          ]
+        },
+        {
+          "tag": "Career",
+          "title": "Consultoría de carrera",
+          "desc": "Te ayudamos a encontrar el trabajo que va contigo y cómo prepararte.",
+          "items": [
+            "Presentación de empleos adecuados para ti",
+            "Orientación profesional según tus características",
+            "Recomendación de certificaciones adecuadas"
+          ]
+        },
+        {
+          "tag": "Management",
+          "title": "Gestión de sistemas y canales",
+          "desc": "Gestionamos y operamos sistemas y canales en línea de forma organizada.",
+          "items": [
+            "Gestión de sistemas",
+            "Gestión de YouTube",
+            "Gestión de redes sociales",
+            "Gestión de negocios complementarios"
+          ]
+        },
+        {
+          "tag": "Content & Entertainment",
+          "title": "Contenidos y entretenimiento",
+          "desc": "Producimos contenidos como música, personajes y libros, y operamos negocios de entretenimiento y MCN.",
+          "items": [
+            "Producción de discos",
+            "Producción de emoticonos",
+            "Publicación de libros",
+            "Entretenimiento",
+            "Negocio MCN"
+          ]
+        }
       ],
       "faq": [
-        { "q": "¿Qué tipo de empresa es Auraq (오라크)?", "a": "Auraq (오라크) es una empresa integral dedicada al desarrollo y la distribución de aplicaciones, sitios web y programas, la consultoría de carrera, la gestión de sistemas y canales de redes sociales, la producción de contenidos como discos, emoticonos y libros, y el negocio de entretenimiento y MCN." },
-        { "q": "¿Qué significa el nombre Auraq?", "a": "Combina Aura (luz propia, energía y presencia imponente) y Quake (terremoto, gran cambio tectónico e impacto). Refleja la filosofía de sacudir el mercado con una esencia sólida y no con ruido." },
-        { "q": "¿A qué negocios se dedica Auraq?", "a": "Desarrollo y distribución de aplicaciones, webs y programas; apoyo profesional como orientación y presentación de empleos; gestión de sistemas, YouTube, redes sociales y negocios complementarios; producción de discos, emoticonos y libros; y negocios de entretenimiento y MCN." },
-        { "q": "¿Qué incluye la consultoría de carrera?", "a": "Presentamos empleos adecuados para ti, ofrecemos orientación según tus características y recomendamos certificaciones apropiadas." },
-        { "q": "¿Cómo puedo contactarlos?", "a": "Puedes escribirnos al correo rnrnmm2@gmail.com o por Telegram a @qpxm5." }
+        {
+          "q": "¿Qué tipo de empresa es Auraq (오라크)?",
+          "a": "Auraq (오라크) es una empresa integral dedicada al desarrollo y la distribución de aplicaciones, sitios web y programas, la consultoría de carrera, la gestión de sistemas y canales de redes sociales, la producción de contenidos como discos, emoticonos y libros, y el negocio de entretenimiento y MCN."
+        },
+        {
+          "q": "¿Qué significa el nombre Auraq?",
+          "a": "Combina Aura (luz propia, energía y presencia imponente) y Quake (terremoto, gran cambio tectónico e impacto). Refleja la filosofía de sacudir el mercado con una esencia sólida y no con ruido."
+        },
+        {
+          "q": "¿A qué negocios se dedica Auraq?",
+          "a": "Desarrollo y distribución de aplicaciones, webs y programas; apoyo profesional como orientación y presentación de empleos; gestión de sistemas, YouTube, redes sociales y negocios complementarios; producción de discos, emoticonos y libros; y negocios de entretenimiento y MCN."
+        },
+        {
+          "q": "¿Qué incluye la consultoría de carrera?",
+          "a": "Presentamos empleos adecuados para ti, ofrecemos orientación según tus características y recomendamos certificaciones apropiadas."
+        },
+        {
+          "q": "¿Cómo puedo contactarlos?",
+          "a": "Puedes escribirnos al correo rnrnmm2@gmail.com o por Telegram a @qpxm5."
+        }
       ]
     }
   },
@@ -269,11 +544,31 @@
       "link": "",
       "public": true,
       "tx": {
-        "ko": { "title": "오라크(Auraq) 사업 개시", "category": "연혁", "desc": "정보통신업·응용 소프트웨어 개발 및 공급업, 광고 대행업, 매니저업, 미디어콘텐츠창작업으로 사업을 시작했습니다." },
-        "en": { "title": "Auraq business launched", "category": "History", "desc": "We started business in information and communications, application software development and supply, advertising agency, management, and media content creation." },
-        "ja": { "title": "オラク(Auraq)事業開始", "category": "沿革", "desc": "情報通信業、応用ソフトウェアの開発・供給業、広告代行業、マネージャー業、メディアコンテンツ創作業として事業を開始しました。" },
-        "zh": { "title": "Auraq 业务启动", "category": "沿革", "desc": "以信息通信业、应用软件开发与供应业、广告代理业、经纪业、媒体内容创作业开始了业务。" },
-        "es": { "title": "Inicio de actividades de Auraq", "category": "Historia", "desc": "Comenzamos la actividad en comunicaciones e información, desarrollo y suministro de software de aplicaciones, agencia de publicidad, representación artística y creación de contenidos multimedia." }
+        "ko": {
+          "title": "오라크(Auraq) 사업 개시",
+          "category": "연혁",
+          "desc": "정보통신업·응용 소프트웨어 개발 및 공급업, 광고 대행업, 매니저업, 미디어콘텐츠창작업으로 사업을 시작했습니다."
+        },
+        "en": {
+          "title": "Auraq business launched",
+          "category": "History",
+          "desc": "We started business in information and communications, application software development and supply, advertising agency, management, and media content creation."
+        },
+        "ja": {
+          "title": "オラク(Auraq)事業開始",
+          "category": "沿革",
+          "desc": "情報通信業、応用ソフトウェアの開発・供給業、広告代行業、マネージャー業、メディアコンテンツ創作業として事業を開始しました。"
+        },
+        "zh": {
+          "title": "Auraq 业务启动",
+          "category": "沿革",
+          "desc": "以信息通信业、应用软件开发与供应业、广告代理业、经纪业、媒体内容创作业开始了业务。"
+        },
+        "es": {
+          "title": "Inicio de actividades de Auraq",
+          "category": "Historia",
+          "desc": "Comenzamos la actividad en comunicaciones e información, desarrollo y suministro de software de aplicaciones, agencia de publicidad, representación artística y creación de contenidos multimedia."
+        }
       }
     },
     {
@@ -282,11 +577,31 @@
       "link": "",
       "public": false,
       "tx": {
-        "ko": { "title": "(예시) 작업물 제목", "category": "앱 개발", "desc": "관리자 페이지에서 제목·설명·이미지·링크를 입력하면 이 칸처럼 표시됩니다. 이 예시는 '공개'를 꺼 두었기 때문에 사이트에는 보이지 않습니다." },
-        "en": { "title": "(Example) Work title", "category": "App development", "desc": "Once you enter a title, description, image and link in the admin page, it appears like this. This example has 'Public' turned off, so it does not appear on the site." },
-        "ja": { "title": "(例)作品タイトル", "category": "アプリ開発", "desc": "管理ページでタイトル・説明・画像・リンクを入力すると、このように表示されます。この例は「公開」をオフにしているため、サイトには表示されません。" },
-        "zh": { "title": "(示例)作品标题", "category": "应用开发", "desc": "在管理页面填写标题、说明、图片和链接后，会像这样显示。此示例已关闭“公开”，因此不会在网站上显示。" },
-        "es": { "title": "(Ejemplo) Título del trabajo", "category": "Desarrollo de apps", "desc": "Al introducir título, descripción, imagen y enlace en el panel de administración, se mostrará así. Este ejemplo tiene «Público» desactivado, por lo que no aparece en el sitio." }
+        "ko": {
+          "title": "(예시) 작업물 제목",
+          "category": "앱 개발",
+          "desc": "관리자 페이지에서 제목·설명·이미지·링크를 입력하면 이 칸처럼 표시됩니다. 이 예시는 '공개'를 꺼 두었기 때문에 사이트에는 보이지 않습니다."
+        },
+        "en": {
+          "title": "(Example) Work title",
+          "category": "App development",
+          "desc": "Once you enter a title, description, image and link in the admin page, it appears like this. This example has 'Public' turned off, so it does not appear on the site."
+        },
+        "ja": {
+          "title": "(例)作品タイトル",
+          "category": "アプリ開発",
+          "desc": "管理ページでタイトル・説明・画像・リンクを入力すると、このように表示されます。この例は「公開」をオフにしているため、サイトには表示されません。"
+        },
+        "zh": {
+          "title": "(示例)作品标题",
+          "category": "应用开发",
+          "desc": "在管理页面填写标题、说明、图片和链接后，会像这样显示。此示例已关闭“公开”，因此不会在网站上显示。"
+        },
+        "es": {
+          "title": "(Ejemplo) Título del trabajo",
+          "category": "Desarrollo de apps",
+          "desc": "Al introducir título, descripción, imagen y enlace en el panel de administración, se mostrará así. Este ejemplo tiene «Público» desactivado, por lo que no aparece en el sitio."
+        }
       }
     }
   ]
