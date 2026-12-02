@@ -46,6 +46,30 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lang.removeAttribute('open'); });
   }
 
+  /* ---- 포트폴리오 사진 크게 보기: 누르면 확대, 아무 곳이나 누르거나 Esc로 닫기 ---- */
+  var zoom = document.createElement('dialog');
+  if (zoom.showModal) {
+    zoom.className = 'zoom';
+    zoom.innerHTML = '<button type="button" aria-label="Close">×</button><img alt="">';
+    document.body.appendChild(zoom);
+    zoom.addEventListener('click', function () { zoom.close(); });
+    document.querySelectorAll('.work-img').forEach(function (img) {
+      img.classList.add('zoomable');
+      img.tabIndex = 0;
+      img.setAttribute('role', 'button');
+      var open = function () {
+        var big = zoom.querySelector('img');
+        big.src = img.src;
+        big.alt = img.alt;
+        zoom.showModal();
+      };
+      img.addEventListener('click', open);
+      img.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+      });
+    });
+  }
+
   /* ---- 스크롤 등장 효과 ---- */
   var items = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('in'); }); return; }

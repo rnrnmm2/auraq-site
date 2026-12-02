@@ -188,6 +188,11 @@ html[lang^="ja"] body, html[lang^="zh"] body { word-break: normal; line-break: s
 /* Portfolio */
 .work { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
 .work-img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.work-img.zoomable { cursor: zoom-in; }
+.zoom { margin: auto; padding: 0; border: 0; background: transparent; max-width: 96vw; max-height: 94vh; overflow: visible; cursor: zoom-out; }
+.zoom::backdrop { background: rgba(0, 0, 0, .85); }
+.zoom img { display: block; width: auto; height: auto; min-width: min(900px, 92vw); max-width: 96vw; max-height: 90vh; object-fit: contain; }
+.zoom button { position: fixed; top: 12px; right: 16px; border: 0; background: none; color: #fff; font-size: 2.2rem; line-height: 1; cursor: pointer; }
 .work-body { padding: 22px 24px 26px; display: grid; gap: 8px; }
 .work .meta { color: var(--accent-text); font-size: .85rem; font-weight: 700; }
 .work h3 { font-size: 1.2rem; letter-spacing: -.02em; }
