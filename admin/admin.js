@@ -312,7 +312,7 @@
       fields: [{ key: 'public', l: '사이트에 공개 (모든 언어)', t: 'check' }, { key: 'date', l: '날짜 (예: 2025-03)' },
         { key: 'title', l: '제목 (' + curLabel + ')', of: inLang }, { key: 'category', l: '분류 (' + curLabel + ') 예: 앱 개발, 연혁', of: inLang },
         { key: 'desc', l: '설명 (' + curLabel + ')', t: 'area', rows: 3, of: inLang },
-        { key: 'link', l: '링크 (선택)' }, { key: 'image', l: '이미지 (선택, 자동으로 줄여서 올립니다)', t: 'image' }] }));
+        { key: 'link', l: '링크 (선택, 여러 개는 띄어쓰기로 구분)' }, { key: 'image', l: '이미지 (선택, 자동으로 줄여서 올립니다)', t: 'image' }] }));
     app.append(cp);
 
     var cf = card('8. 자주 묻는 질문 (FAQ) (' + curLabel + ')', 'AI 답변·검색에 직접 인용되기 좋은 칸입니다. 화면에 보이는 내용 그대로 검색용 데이터(FAQ 스키마)에도 들어갑니다. 언어마다 따로 편집합니다.');

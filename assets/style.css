@@ -192,6 +192,7 @@ html[lang^="ja"] body, html[lang^="zh"] body { word-break: normal; line-break: s
 .work .meta { color: var(--accent-text); font-size: .85rem; font-weight: 700; }
 .work h3 { font-size: 1.2rem; letter-spacing: -.02em; }
 .work-body > p:not(.meta) { color: var(--muted); font-size: .96rem; }
+.work-links { display: flex; flex-wrap: wrap; column-gap: 16px; }
 .more { display: inline-flex; gap: 6px; align-items: center; color: var(--accent-text); font-weight: 700; text-decoration: none; margin-top: 4px; }
 
 /* FAQ */
