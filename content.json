@@ -863,6 +863,19 @@
           "desc": "공유기 안에서 쓰는 내부 IP를 클릭 한 번으로 바꾸는 Windows용 프로그램입니다. 자주 쓰는 IP 저장과 자동 IP 복구를 지원합니다."
         }
       }
+    },
+    {
+      "date": "2026-10",
+      "image": "assets/uploads/1796208522136.jpg",
+      "link": "https://drive.google.com/uc?export=download&id=122ejL17JhgU-4xeeFVMuImYSDPZMw8ls",
+      "public": true,
+      "tx": {
+        "ko": {
+          "title": "MAC 변경기",
+          "category": "PC 프로그램",
+          "desc": "네트워크 어댑터의 MAC 주소를 직접 입력하거나 무작위로 바꾸는 Windows용 프로그램입니다. 원래 주소 복원과 프리셋 저장을 지원합니다."
+        }
+      }
     }
   ]
 }
