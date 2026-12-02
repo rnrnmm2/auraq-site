@@ -837,6 +837,19 @@
           "desc": ""
         }
       }
+    },
+    {
+      "date": "2026-10",
+      "image": "assets/uploads/1796208289488.jpg",
+      "link": "https://drive.google.com/uc?export=download&id=1qN6r_y_igU88DVbBkB3CrypDJDX_SZKI",
+      "public": true,
+      "tx": {
+        "ko": {
+          "title": "디스크 볼륨 ID 변경기",
+          "category": "PC 프로그램",
+          "desc": "드라이브(C:, D:, USB 등)의 볼륨 ID(일련번호)를 원하는 값으로 바꾸는 Windows용 프로그램입니다. 변경 기록이 남아 원래 값으로 되돌릴 수 있습니다."
+        }
+      }
     }
   ]
 }

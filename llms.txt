@@ -33,6 +33,7 @@
 - 2026-12 VIP Club [앱 개발]: 구매 자체가 멤버십인 아트/풍자 컨셉 모바일 앱. 소유 증서·블랙카드 발급, 회원 순번 실시간 표시, 온라인 인증 페이지 기능 포함.
 - 2026-12 InstallCraft [PC 프로그램]: 내 프로그램의 설치파일(Setup.exe)을 코딩 없이 만드는 Windows용 PC 프로그램입니다. 파일·바로가기·라이선스를 설정하고 버튼 한 번으로 빌드합니다. (https://drive.google.com/uc?export=download&id=1wA-iyA-YqZgYsDMVlDLvWUD74_I42pAD)
 - 2026-10 통합 방어기 [PC 프로그램]: 게임서버·웹서버·개인 PC로 몰리는 접속 폭주를 감시하고 해당 IP를 차단하는 Windows용 방어 프로그램입니다. (https://drive.google.com/uc?export=download&id=1KDdDlZycJw9cnXSrVb3vJkOqW8uW5dOk)
+- 2026-10 디스크 볼륨 ID 변경기 [PC 프로그램]: 드라이브(C:, D:, USB 등)의 볼륨 ID(일련번호)를 원하는 값으로 바꾸는 Windows용 프로그램입니다. 변경 기록이 남아 원래 값으로 되돌릴 수 있습니다. (https://drive.google.com/uc?export=download&id=1qN6r_y_igU88DVbBkB3CrypDJDX_SZKI)
 
 ## 자주 묻는 질문
 **Q. Auraq(오라크)는 어떤 회사인가요?**
