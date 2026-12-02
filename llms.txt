@@ -23,6 +23,7 @@
 
 ## 포트폴리오
 - 2022-12 오라크(Auraq) 사업 개시 [연혁]: 정보통신업·응용 소프트웨어 개발 및 공급업, 광고 대행업, 매니저업, 미디어콘텐츠창작업으로 사업을 시작했습니다.
+- 2026-08 계산기+ Pro [앱 개발]: 비밀 메모장을 담은 계산기 앱입니다. App Store(아래 버튼)와 Google Play에서 만날 수 있습니다. Google Play: play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc (https://apps.apple.com/kr/app/id6803343113)
 
 ## 자주 묻는 질문
 **Q. Auraq(오라크)는 어떤 회사인가요?**
