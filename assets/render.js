@@ -102,7 +102,7 @@
     });
   }
   // 링크 칸에 주소를 띄어쓰기로 여러 개 넣으면 스토어 이름 버튼으로 나눠 보여 줌
-  var STORES = { 'chromewebstore.google.com': 'Chrome', 'microsoftedge.microsoft.com': 'Edge', 'store.whale.naver.com': 'Whale', 'addons.mozilla.org': 'Firefox', 'addons.opera.com': 'Opera' };
+  var STORES = { 'chromewebstore.google.com': 'Chrome', 'microsoftedge.microsoft.com': 'Edge', 'store.whale.naver.com': 'Whale', 'addons.mozilla.org': 'Firefox', 'addons.opera.com': 'Opera', 'apps.apple.com': 'App Store', 'play.google.com': 'Google Play' };
   function workLinks(link, more) {
     var urls = String(link || '').split(/\s+/).filter(Boolean);
     var a = urls.map(function (url) {
