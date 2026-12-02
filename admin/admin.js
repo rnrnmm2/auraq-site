@@ -2,14 +2,16 @@
 (function () {
   'use strict';
   var R = window.AuraqRender;
-  var CFG_KEY = 'auraq_admin_github';
+  var API = String(window.AURAQ_API || '').replace(/\/+$/, '');
+  var BRANCH = 'main';
+  var SKEY = 'auraq_admin_session';
 
   var M = { c: null, legal: { privacy: '', terms: '' } };
   var uploads = {};          // 'assets/uploads/x.jpg' -> dataURL
   var pending = new Set();   // 아직 GitHub에 올리지 않은 업로드 경로
   var dirty = false;
   var cur = 'ko';            // 지금 편집 중인 언어
-  var cfg = loadCfg();
+  localStorage.removeItem('auraq_admin_github'); // 예전 방식으로 저장해 둔 토큰 삭제
 
   /* ---------- 작은 유틸 ---------- */
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -49,64 +51,65 @@
   }
   window.addEventListener('beforeunload', function (e) { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
 
-  /* ---------- GitHub 연결 설정 (토큰은 이 브라우저에만 저장) ---------- */
-  function loadCfg() {
-    try { return Object.assign({ owner: '', repo: '', branch: 'main', token: '' }, JSON.parse(localStorage.getItem(CFG_KEY) || '{}')); }
-    catch (e) { return { owner: '', repo: '', branch: 'main', token: '' }; }
-  }
-  function cfgReady() { return cfg.owner && cfg.repo && cfg.branch && cfg.token; }
+  /* ---------- 로그인 (GitHub 토큰은 서버에만 있음) ---------- */
+  var session = function () { return sessionStorage.getItem(SKEY) || ''; };
 
-  async function gh(path, opts) {
-    opts = opts || {};
-    var r = await fetch('https://api.github.com/repos/' + cfg.owner + '/' + cfg.repo + path, {
-      method: opts.method || 'GET',
-      body: opts.body,
-      headers: Object.assign({ Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', Authorization: 'Bearer ' + cfg.token },
-        opts.body ? { 'Content-Type': 'application/json' } : {})
+  // 편집 중인 화면을 지우지 않고 위에 덮어 띄움 (만료돼도 작성한 내용 유지)
+  function showLogin(message) {
+    if ($('#login')) return;
+    var id = h('input', { type: 'text', autocomplete: 'username', required: true });
+    var pw = h('input', { type: 'password', autocomplete: 'current-password', required: true });
+    var err = h('div', { class: 'warn', hidden: !message, text: message || '' });
+    var btn = h('button', { type: 'submit', class: 'btn primary', text: '로그인' });
+    var form = h('form', { class: 'card' }, h('h2', { text: 'Auraq 관리자 로그인' }), err,
+      h('div', { class: 'field' }, h('label', { text: '아이디' }), id),
+      h('div', { class: 'field' }, h('label', { text: '비밀번호' }), pw), btn);
+    var wrap = h('div', { id: 'login', class: 'login' }, form);
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault(); btn.disabled = true;
+      try {
+        var r = await fetch(API + '/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: id.value, password: pw.value }) });
+        var data = await r.json();
+        if (!r.ok) throw new Error(data.message || '로그인 실패');
+        sessionStorage.setItem(SKEY, data.session);
+        wrap.remove();
+        if (!M.c) load(); else toast('다시 로그인했습니다. [GitHub에 저장]을 한 번 더 누르세요.', 'good');
+      } catch (e2) {
+        err.hidden = false; err.textContent = e2.message === 'Failed to fetch' ? '로그인 서버에 연결할 수 없습니다.' : e2.message;
+        btn.disabled = false;
+      }
     });
-    if (!r.ok) {
-      var m = ''; try { m = (await r.json()).message; } catch (e) { /* ignore */ }
-      var hint = { 401: '토큰이 올바르지 않거나 만료됐습니다.', 403: '토큰에 이 저장소의 Contents 쓰기 권한이 없습니다.', 404: '저장소·브랜치를 찾을 수 없거나 토큰에 접근 권한이 없습니다.', 409: '저장소가 비어 있습니다. 먼저 배포 폴더의 파일을 한 번 올려 주세요.' }[r.status];
-      throw new Error('GitHub ' + r.status + ': ' + (hint || m || '요청 실패'));
-    }
-    return r.json();
+    document.body.append(wrap);
+    id.focus();
   }
-  async function ghRaw(path) {
-    var r = await fetch('https://api.github.com/repos/' + cfg.owner + '/' + cfg.repo + '/contents/' + encodeURI(path) + '?ref=' + encodeURIComponent(cfg.branch), {
-      headers: { Accept: 'application/vnd.github.raw+json', Authorization: 'Bearer ' + cfg.token }
+
+  async function api(path, opts) {
+    var r = await fetch(API + '/github' + path, {
+      method: opts.method || 'GET', body: opts.body,
+      headers: Object.assign({ Authorization: 'Bearer ' + session() }, opts.body ? { 'Content-Type': 'application/json' } : {})
     });
-    if (!r.ok) throw new Error(path + ' 읽기 실패 (' + r.status + ')');
-    return r.text();
+    if (r.ok) return r;
+    var m = ''; try { m = (await r.json()).message; } catch (e) { /* ignore */ }
+    if (r.status === 401) { sessionStorage.removeItem(SKEY); showLogin(m); }
+    throw new Error(m || '요청 실패 (' + r.status + ')');
   }
-  async function siteRaw(path) {
-    var r = await fetch('../' + path, { cache: 'no-store' });
-    if (!r.ok) throw new Error(path + ' 읽기 실패 (' + r.status + ')');
-    return r.text();
-  }
+  async function gh(path, opts) { return (await api(path, opts || {})).json(); }
+  async function ghRaw(path) { return (await api('/contents/' + path, {})).text(); }
 
   /* ---------- 불러오기 ---------- */
   async function load() {
-    var source = '';
+    if (!API) { $('#app').replaceChildren(h('div', { class: 'warn', text: '로그인 서버 주소(admin/config.js)가 아직 설정되지 않았습니다.' })); return; }
+    if (!session()) { showLogin(); return; }
     try {
-      if (cfgReady()) {
-        M.c = R.normalize(JSON.parse(await ghRaw('content.json')));
-        M.legal.privacy = await ghRaw('legal/privacy.md');
-        M.legal.terms = await ghRaw('legal/terms.md');
-        source = 'github';
-      } else throw new Error('GitHub 미연결');
+      M.c = R.normalize(JSON.parse(await ghRaw('content.json')));
+      M.legal.privacy = await ghRaw('legal/privacy.md');
+      M.legal.terms = await ghRaw('legal/terms.md');
     } catch (e) {
-      try {
-        M.c = R.normalize(JSON.parse(await siteRaw('content.json')));
-        M.legal.privacy = await siteRaw('legal/privacy.md');
-        M.legal.terms = await siteRaw('legal/terms.md');
-        source = cfgReady() ? 'site-fallback' : 'site';
-        if (source === 'site-fallback') toast('GitHub에서 읽지 못해 사이트의 파일을 불러왔습니다: ' + e.message, 'err');
-      } catch (e2) {
-        $('#app').replaceChildren(h('div', { class: 'warn', text: '내용 파일을 불러오지 못했습니다. 로컬에서 열었다면 미리보기.bat으로 실행하세요. (' + e2.message + ')' }));
-        return;
-      }
+      M.c = null;
+      $('#app').replaceChildren(h('div', { class: 'warn', text: '내용을 불러오지 못했습니다: ' + e.message }));
+      return;
     }
-    draw(source);
+    draw();
     dirty = false; $('#state').textContent = '변경 없음';
   }
 
@@ -207,28 +210,16 @@
   /* ---------- 화면 구성 ---------- */
   function card(title, hint) { return h('section', { class: 'card' }, h('h2', { text: title }), hint ? h('p', { class: 'hint', text: hint }) : null); }
 
-  function draw(source) {
+  function draw() {
     var app = $('#app'); app.replaceChildren();
     var P = 'c.langs.' + cur + '.';
     var curLabel = R.LANGS.filter(function (l) { return l.code === cur; })[0].label;
 
-    // 연결 상태 + GitHub 설정
-    var c0 = card('GitHub 연결', '여기에 연결해야 [GitHub에 저장]이 동작합니다. 토큰은 이 브라우저에만 저장되고 사이트 파일에는 들어가지 않습니다.');
-    c0.append(h('div', { class: source === 'github' ? 'ok' : 'warn' },
-      source === 'github' ? 'GitHub 저장소에서 최신 내용을 불러왔습니다.' : '아직 GitHub에 연결되지 않았습니다. 지금은 사이트에 올라가 있는 파일을 보여 줍니다. 아래 연결 정보를 입력하면 저장할 수 있습니다.'));
-    var fOwner = h('input', { type: 'text', value: cfg.owner, placeholder: 'GitHub 아이디 (예: rnrnmm2)' });
-    var fRepo = h('input', { type: 'text', value: cfg.repo, placeholder: '저장소 이름' });
-    var fBranch = h('input', { type: 'text', value: cfg.branch, placeholder: 'main' });
-    var fToken = h('input', { type: 'password', value: cfg.token, placeholder: 'github_pat_…', autocomplete: 'off' });
-    c0.append(
-      h('div', { class: 'row2' }, h('div', { class: 'field' }, h('label', { text: 'GitHub 아이디' }), fOwner), h('div', { class: 'field' }, h('label', { text: '저장소 이름' }), fRepo)),
-      h('div', { class: 'row2' }, h('div', { class: 'field' }, h('label', { text: '브랜치' }), fBranch), h('div', { class: 'field' }, h('label', { text: '액세스 토큰 (Fine-grained, Contents 읽기/쓰기)' }), fToken)),
-      h('div', { class: 'tools' },
-        h('button', { type: 'button', class: 'btn primary', text: '연결 저장 후 다시 불러오기', onclick: function () {
-          cfg = { owner: fOwner.value.trim(), repo: fRepo.value.trim(), branch: fBranch.value.trim() || 'main', token: fToken.value.trim() };
-          localStorage.setItem(CFG_KEY, JSON.stringify(cfg)); load();
-        } }),
-        h('button', { type: 'button', class: 'btn', text: '연결 해제(토큰 삭제)', onclick: function () { localStorage.removeItem(CFG_KEY); cfg = loadCfg(); load(); } })));
+    var c0 = card('로그인됨', '8시간 뒤 자동으로 만료됩니다. 공용 PC에서는 꼭 로그아웃하세요.');
+    c0.append(h('button', { type: 'button', class: 'btn', text: '로그아웃', onclick: function () {
+      if (dirty && !confirm('저장하지 않은 변경이 사라집니다. 로그아웃할까요?')) return;
+      sessionStorage.removeItem(SKEY); dirty = false; location.reload();
+    } }));
     app.append(c0);
 
     // 편집할 언어 선택
@@ -237,7 +228,7 @@
         R.LANGS.map(function (l) {
           return h('button', { type: 'button', class: 'btn sm' + (l.code === cur ? ' on' : ''), text: l.label, onclick: function () {
             if (l.code === cur) return;
-            var y = window.scrollY; cur = l.code; draw(source); window.scrollTo(0, y);
+            var y = window.scrollY; cur = l.code; draw(); window.scrollTo(0, y);
           } });
         })),
       h('p', { class: 'hint', text: cur === 'ko'
@@ -364,11 +355,12 @@
   }
 
   async function save() {
-    if (!cfgReady()) { toast('먼저 맨 위 [GitHub 연결]에 아이디·저장소·토큰을 입력하고 저장하세요.', 'err'); window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    if (!M.c) return;
+    if (!session()) { showLogin(); return; }
     var btn = $('#btnSave'); btn.disabled = true; btn.textContent = '저장 중…';
     try {
       var files = buildFiles();
-      var ref = await gh('/git/ref/heads/' + encodeURIComponent(cfg.branch));
+      var ref = await gh('/git/ref/heads/' + BRANCH);
       var parentSha = ref.object.sha;
       var parent = await gh('/git/commits/' + parentSha);
       var entries = await Promise.all(Object.keys(files).map(async function (p) {
@@ -377,7 +369,7 @@
       }));
       var tree = await gh('/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: parent.tree.sha, tree: entries }) });
       var commit = await gh('/git/commits', { method: 'POST', body: JSON.stringify({ message: '관리자: 콘텐츠 수정 (' + new Date().toISOString().slice(0, 16).replace('T', ' ') + ')', tree: tree.sha, parents: [parentSha] }) });
-      await gh('/git/refs/heads/' + encodeURIComponent(cfg.branch), { method: 'PATCH', body: JSON.stringify({ sha: commit.sha }) });
+      await gh('/git/refs/heads/' + BRANCH, { method: 'PATCH', body: JSON.stringify({ sha: commit.sha }) });
       pending.clear(); dirty = false; $('#state').textContent = '저장 완료';
       toast('저장했습니다. 사이트에는 보통 1~2분 뒤 반영됩니다.', 'good');
     } catch (e) {
