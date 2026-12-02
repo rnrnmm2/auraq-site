@@ -817,24 +817,24 @@
           "desc": "게임서버·웹서버·개인 PC로 몰리는 접속 폭주를 감시하고 해당 IP를 차단하는 Windows용 방어 프로그램입니다."
         },
         "en": {
-          "title": "Integrated Guard",
-          "category": "PC software",
-          "desc": "A Windows defense program that watches for connection floods against game servers, web servers or your PC and blocks the offending IP."
+          "title": "",
+          "category": "",
+          "desc": ""
         },
         "ja": {
-          "title": "統合ガード",
-          "category": "PCソフト",
-          "desc": "ゲームサーバー・Webサーバー・個人PCへの接続の集中を監視し、該当IPを遮断するWindows用の防御ソフトです。"
+          "title": "",
+          "category": "",
+          "desc": ""
         },
         "zh": {
-          "title": "综合防护器",
-          "category": "电脑软件",
-          "desc": "监控针对游戏服务器、网站服务器和个人电脑的连接洪水，并拦截相应IP的Windows防护软件。"
+          "title": "",
+          "category": "",
+          "desc": ""
         },
         "es": {
-          "title": "Guardián integrado",
-          "category": "Programa para PC",
-          "desc": "Programa de defensa para Windows que vigila avalanchas de conexiones contra servidores de juegos, servidores web o su PC y bloquea la IP responsable."
+          "title": "",
+          "category": "",
+          "desc": ""
         }
       }
     }
