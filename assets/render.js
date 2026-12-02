@@ -34,11 +34,11 @@
   var relPrefix = function (code) { return code === 'ko' ? '' : '../'; };  // 현재 페이지에서 사이트 루트까지
 
   var UI = {
-    ko: { skip: '본문 바로가기', menuOpen: '메뉴 열기', menuClose: '메뉴 닫기', nav: { about: '소개', services: '사업 영역', portfolio: '포트폴리오', faq: 'FAQ', contact: '문의' }, mainMenu: '주요 메뉴', home: '홈', themeLabel: '화면 모드', theme: { system: '시스템', dark: '다크', light: '라이트' }, langLabel: '언어', faqTitle: '자주 묻는 질문', more: '자세히 보기', f: { address: '주소', company: '상호', ceo: '대표', bizNo: '사업자등록번호', mailOrder: '통신판매업 신고번호', email: '이메일' }, policyNav: '약관 및 정책', privacy: '개인정보 처리방침', terms: '이용약관', symbolAlt: '브랜드 심볼', logoAlt: '로고' },
-    en: { skip: 'Skip to content', menuOpen: 'Open menu', menuClose: 'Close menu', nav: { about: 'About', services: 'Business', portfolio: 'Portfolio', faq: 'FAQ', contact: 'Contact' }, mainMenu: 'Main menu', home: 'Home', themeLabel: 'Display mode', theme: { system: 'System', dark: 'Dark', light: 'Light' }, langLabel: 'Language', faqTitle: 'Frequently Asked Questions', more: 'Learn more', f: { address: 'Address', company: 'Company', ceo: 'CEO', bizNo: 'Business Reg. No.', mailOrder: 'Mail-order Business Report No.', email: 'Email' }, policyNav: 'Terms and policies', privacy: 'Privacy Policy (Korean)', terms: 'Terms of Use (Korean)', symbolAlt: 'brand symbol', logoAlt: 'logo' },
-    ja: { skip: '本文へ移動', menuOpen: 'メニューを開く', menuClose: 'メニューを閉じる', nav: { about: '紹介', services: '事業領域', portfolio: 'ポートフォリオ', faq: 'FAQ', contact: 'お問い合わせ' }, mainMenu: 'メインメニュー', home: 'ホーム', themeLabel: '表示モード', theme: { system: 'システム', dark: 'ダーク', light: 'ライト' }, langLabel: '言語', faqTitle: 'よくある質問', more: '詳しく見る', f: { address: '所在地', company: '商号', ceo: '代表者', bizNo: '事業者登録番号', mailOrder: '通信販売業申告番号', email: 'メール' }, policyNav: '規約とポリシー', privacy: 'プライバシーポリシー(韓国語)', terms: '利用規約(韓国語)', symbolAlt: 'ブランドシンボル', logoAlt: 'ロゴ' },
-    zh: { skip: '跳到正文', menuOpen: '打开菜单', menuClose: '关闭菜单', nav: { about: '简介', services: '业务领域', portfolio: '作品集', faq: 'FAQ', contact: '联系' }, mainMenu: '主菜单', home: '首页', themeLabel: '显示模式', theme: { system: '系统', dark: '深色', light: '浅色' }, langLabel: '语言', faqTitle: '常见问题', more: '了解更多', f: { address: '地址', company: '公司名称', ceo: '代表', bizNo: '事业者登记号码', mailOrder: '通信销售业申报号码', email: '邮箱' }, policyNav: '条款与政策', privacy: '隐私政策(韩语)', terms: '使用条款(韩语)', symbolAlt: '品牌标志', logoAlt: '标志' },
-    es: { skip: 'Saltar al contenido', menuOpen: 'Abrir menú', menuClose: 'Cerrar menú', nav: { about: 'Nosotros', services: 'Negocios', portfolio: 'Portafolio', faq: 'FAQ', contact: 'Contacto' }, mainMenu: 'Menú principal', home: 'Inicio', themeLabel: 'Modo de pantalla', theme: { system: 'Sistema', dark: 'Oscuro', light: 'Claro' }, langLabel: 'Idioma', faqTitle: 'Preguntas frecuentes', more: 'Más información', f: { address: 'Dirección', company: 'Razón social', ceo: 'Representante', bizNo: 'N.º de registro empresarial', mailOrder: 'N.º de venta por correspondencia', email: 'Correo' }, policyNav: 'Términos y políticas', privacy: 'Política de privacidad (coreano)', terms: 'Términos de uso (coreano)', symbolAlt: 'símbolo de la marca', logoAlt: 'logotipo' }
+    ko: { skip: '본문 바로가기', menuOpen: '메뉴 열기', menuClose: '메뉴 닫기', nav: { about: '소개', services: '사업 영역', portfolio: '포트폴리오', faq: 'FAQ', contact: '문의' }, mainMenu: '주요 메뉴', home: '홈', themeLabel: '화면 모드', theme: { system: '시스템', dark: '다크', light: '라이트' }, langLabel: '언어', faqTitle: '자주 묻는 질문', more: '자세히 보기', download: '다운로드', f: { address: '주소', company: '상호', ceo: '대표', bizNo: '사업자등록번호', mailOrder: '통신판매업 신고번호', email: '이메일' }, policyNav: '약관 및 정책', privacy: '개인정보 처리방침', terms: '이용약관', symbolAlt: '브랜드 심볼', logoAlt: '로고' },
+    en: { skip: 'Skip to content', menuOpen: 'Open menu', menuClose: 'Close menu', nav: { about: 'About', services: 'Business', portfolio: 'Portfolio', faq: 'FAQ', contact: 'Contact' }, mainMenu: 'Main menu', home: 'Home', themeLabel: 'Display mode', theme: { system: 'System', dark: 'Dark', light: 'Light' }, langLabel: 'Language', faqTitle: 'Frequently Asked Questions', more: 'Learn more', download: 'Download', f: { address: 'Address', company: 'Company', ceo: 'CEO', bizNo: 'Business Reg. No.', mailOrder: 'Mail-order Business Report No.', email: 'Email' }, policyNav: 'Terms and policies', privacy: 'Privacy Policy (Korean)', terms: 'Terms of Use (Korean)', symbolAlt: 'brand symbol', logoAlt: 'logo' },
+    ja: { skip: '本文へ移動', menuOpen: 'メニューを開く', menuClose: 'メニューを閉じる', nav: { about: '紹介', services: '事業領域', portfolio: 'ポートフォリオ', faq: 'FAQ', contact: 'お問い合わせ' }, mainMenu: 'メインメニュー', home: 'ホーム', themeLabel: '表示モード', theme: { system: 'システム', dark: 'ダーク', light: 'ライト' }, langLabel: '言語', faqTitle: 'よくある質問', more: '詳しく見る', download: 'ダウンロード', f: { address: '所在地', company: '商号', ceo: '代表者', bizNo: '事業者登録番号', mailOrder: '通信販売業申告番号', email: 'メール' }, policyNav: '規約とポリシー', privacy: 'プライバシーポリシー(韓国語)', terms: '利用規約(韓国語)', symbolAlt: 'ブランドシンボル', logoAlt: 'ロゴ' },
+    zh: { skip: '跳到正文', menuOpen: '打开菜单', menuClose: '关闭菜单', nav: { about: '简介', services: '业务领域', portfolio: '作品集', faq: 'FAQ', contact: '联系' }, mainMenu: '主菜单', home: '首页', themeLabel: '显示模式', theme: { system: '系统', dark: '深色', light: '浅色' }, langLabel: '语言', faqTitle: '常见问题', more: '了解更多', download: '下载', f: { address: '地址', company: '公司名称', ceo: '代表', bizNo: '事业者登记号码', mailOrder: '通信销售业申报号码', email: '邮箱' }, policyNav: '条款与政策', privacy: '隐私政策(韩语)', terms: '使用条款(韩语)', symbolAlt: '品牌标志', logoAlt: '标志' },
+    es: { skip: 'Saltar al contenido', menuOpen: 'Abrir menú', menuClose: 'Cerrar menú', nav: { about: 'Nosotros', services: 'Negocios', portfolio: 'Portafolio', faq: 'FAQ', contact: 'Contacto' }, mainMenu: 'Menú principal', home: 'Inicio', themeLabel: 'Modo de pantalla', theme: { system: 'Sistema', dark: 'Oscuro', light: 'Claro' }, langLabel: 'Idioma', faqTitle: 'Preguntas frecuentes', more: 'Más información', download: 'Descargar', f: { address: 'Dirección', company: 'Razón social', ceo: 'Representante', bizNo: 'N.º de registro empresarial', mailOrder: 'N.º de venta por correspondencia', email: 'Correo' }, policyNav: 'Términos y políticas', privacy: 'Política de privacidad (coreano)', terms: 'Términos de uso (coreano)', symbolAlt: 'símbolo de la marca', logoAlt: 'logotipo' }
   };
 
   var LEGAL = {
@@ -103,11 +103,11 @@
   }
   // 링크 칸에 주소를 띄어쓰기로 여러 개 넣으면 스토어 이름 버튼으로 나눠 보여 줌
   var STORES = { 'chromewebstore.google.com': 'Chrome', 'microsoftedge.microsoft.com': 'Edge', 'store.whale.naver.com': 'Whale', 'addons.mozilla.org': 'Firefox', 'addons.opera.com': 'Opera', 'apps.apple.com': 'App Store', 'play.google.com': 'Google Play' };
-  function workLinks(link, more) {
+  function workLinks(link, more, download) {
     var urls = String(link || '').split(/\s+/).filter(Boolean);
     var a = urls.map(function (url) {
       var host = (url.split('/')[2] || url);
-      return '<a class="more" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(urls.length > 1 ? STORES[host] || host : more) + ' ' + ICON.arrow + '</a>';
+      return '<a class="more" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(host === 'drive.google.com' ? download : urls.length > 1 ? STORES[host] || host : more) + ' ' + ICON.arrow + '</a>';
     }).join('');
     return urls.length > 1 ? '<div class="work-links">' + a + '</div>' : a;
   }
@@ -300,7 +300,7 @@
           '<div class="work-body"><p class="meta">' + (w.date ? '<time datetime="' + esc(w.date) + '">' + esc(w.date) + '</time>' : '') +
           (w.date && w.category ? ' · ' : '') + esc(w.category) + '</p>' +
           '<h3>' + esc(w.title) + '</h3><p>' + br(w.desc) + '</p>' +
-          workLinks(w.link, u.more) +
+          workLinks(w.link, u.more, u.download) +
           '</div></article>';
       }).join('\n') + '</div></div></section>' : '';
 
