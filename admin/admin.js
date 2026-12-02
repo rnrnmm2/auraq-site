@@ -4,7 +4,8 @@
   var R = window.AuraqRender;
   var API = String(window.AURAQ_API || '').replace(/\/+$/, '');
   var BRANCH = 'main';
-  var SKEY = 'auraq_admin_session';
+  var token = '';            // 로그인 정보는 메모리에만 둠 → 창을 닫거나 새로고침하면 로그아웃
+  var expireTimer;
 
   var M = { c: null, legal: { privacy: '', terms: '' } };
   var uploads = {};          // 'assets/uploads/x.jpg' -> dataURL
@@ -52,7 +53,14 @@
   window.addEventListener('beforeunload', function (e) { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
 
   /* ---------- 로그인 (GitHub 토큰은 서버에만 있음) ---------- */
-  var session = function () { return sessionStorage.getItem(SKEY) || ''; };
+  var session = function () { return token && Date.now() < Number(token.split('.')[0]) ? token : ''; };
+  function endSession(message) { token = ''; clearTimeout(expireTimer); showLogin(message); }
+  function startSession(value) {
+    token = value; clearTimeout(expireTimer);
+    expireTimer = setTimeout(function () { endSession('1시간이 지나 자동 로그아웃됐습니다. 다시 로그인하세요.'); }, Number(value.split('.')[0]) - Date.now());
+  }
+  // 잠자기 등으로 타이머가 늦어진 경우 화면에 돌아올 때 다시 확인
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && token && !session()) endSession('1시간이 지나 자동 로그아웃됐습니다. 다시 로그인하세요.'); });
 
   // 편집 중인 화면을 지우지 않고 위에 덮어 띄움 (만료돼도 작성한 내용 유지)
   function showLogin(message) {
@@ -71,7 +79,7 @@
         var r = await fetch(API + '/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: id.value, password: pw.value }) });
         var data = await r.json();
         if (!r.ok) throw new Error(data.message || '로그인 실패');
-        sessionStorage.setItem(SKEY, data.session);
+        startSession(data.session);
         wrap.remove();
         if (!M.c) load(); else toast('다시 로그인했습니다. [GitHub에 저장]을 한 번 더 누르세요.', 'good');
       } catch (e2) {
@@ -90,7 +98,7 @@
     });
     if (r.ok) return r;
     var m = ''; try { m = (await r.json()).message; } catch (e) { /* ignore */ }
-    if (r.status === 401) { sessionStorage.removeItem(SKEY); showLogin(m); }
+    if (r.status === 401) { endSession(m); }
     throw new Error(m || '요청 실패 (' + r.status + ')');
   }
   async function gh(path, opts) { return (await api(path, opts || {})).json(); }
@@ -215,10 +223,10 @@
     var P = 'c.langs.' + cur + '.';
     var curLabel = R.LANGS.filter(function (l) { return l.code === cur; })[0].label;
 
-    var c0 = card('로그인됨', '8시간 뒤 자동으로 만료됩니다. 공용 PC에서는 꼭 로그아웃하세요.');
+    var c0 = card('로그인됨', '1시간 뒤 자동 로그아웃됩니다. 창을 닫거나 새로고침해도 로그아웃됩니다.');
     c0.append(h('button', { type: 'button', class: 'btn', text: '로그아웃', onclick: function () {
       if (dirty && !confirm('저장하지 않은 변경이 사라집니다. 로그아웃할까요?')) return;
-      sessionStorage.removeItem(SKEY); dirty = false; location.reload();
+      token = ''; dirty = false; location.reload();
     } }));
     app.append(c0);
 
