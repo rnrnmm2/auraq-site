@@ -607,33 +607,33 @@
     {
       "date": "2026-08",
       "image": "assets/uploads/1796194268307.jpg",
-      "link": "https://apps.apple.com/kr/app/id6803343113",
+      "link": "https://apps.apple.com/kr/app/id6803343113 https://play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc",
       "public": true,
       "tx": {
         "ko": {
           "title": "계산기+ Pro",
           "category": "앱 개발",
-          "desc": "비밀 메모장을 담은 계산기 앱입니다. App Store(아래 버튼)와 Google Play에서 만날 수 있습니다.\nGoogle Play: play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc"
+          "desc": "비밀 메모장을 담은 계산기 앱입니다. App Store와 Google Play에서 만날 수 있습니다."
         },
         "en": {
           "title": "Calculator+ Pro",
           "category": "App Development",
-          "desc": "A calculator app with a private memo space. Available on the App Store (button below) and Google Play.\nGoogle Play: play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc"
+          "desc": "A calculator app with a private memo space. Available on the App Store and Google Play."
         },
         "ja": {
           "title": "Calculator+ Pro",
           "category": "アプリ開発",
-          "desc": "秘密のメモ帳を備えた電卓アプリです。App Store（下のボタン）とGoogle Playで公開中です。\nGoogle Play: play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc"
+          "desc": "秘密のメモ帳を備えた電卓アプリです。App StoreとGoogle Playで公開中です。"
         },
         "zh": {
           "title": "Calculator+ Pro",
           "category": "应用开发",
-          "desc": "内置私密备忘录的计算器应用，已在App Store（下方按钮）和Google Play上架。\nGoogle Play: play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc"
+          "desc": "内置私密备忘录的计算器应用，已在App Store和Google Play上架。"
         },
         "es": {
           "title": "Calculator+ Pro",
           "category": "Desarrollo de apps",
-          "desc": "Una calculadora con un bloc de notas privado. Disponible en App Store (botón inferior) y Google Play.\nGoogle Play: play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc"
+          "desc": "Una calculadora con un bloc de notas privado. Disponible en App Store y Google Play."
         }
       }
     },
@@ -673,13 +673,13 @@
     {
       "date": "2026-11",
       "image": "assets/uploads/1796194849965.jpg",
-      "link": "https://apps.apple.com/kr/app/id6832024768",
+      "link": "https://apps.apple.com/kr/app/id6832024768 https://play.google.com/store/apps/details?id=com.thebluehomecare.drainleak",
       "public": true,
       "tx": {
         "ko": {
           "title": "하수구막힘·누수탐지",
           "category": "앱 개발",
-          "desc": "막힘·누수 문제와 지역을 고르면 전화 상담으로 연결하는 설비업체 앱입니다. App Store(아래 버튼)와 Google Play에서 만날 수 있습니다.\nGoogle Play: play.google.com/store/apps/details?id=com.thebluehomecare.drainleak"
+          "desc": "막힘·누수 문제와 지역을 고르면 전화 상담으로 연결하는 설비업체 앱입니다. App Store와 Google Play에서 만날 수 있습니다."
         },
         "en": {},
         "ja": {},

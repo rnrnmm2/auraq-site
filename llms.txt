@@ -23,9 +23,9 @@
 
 ## 포트폴리오
 - 2022-12 오라크(Auraq) 사업 개시 [연혁]: 정보통신업·응용 소프트웨어 개발 및 공급업, 광고 대행업, 매니저업, 미디어콘텐츠창작업으로 사업을 시작했습니다.
-- 2026-08 계산기+ Pro [앱 개발]: 비밀 메모장을 담은 계산기 앱입니다. App Store(아래 버튼)와 Google Play에서 만날 수 있습니다. Google Play: play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc (https://apps.apple.com/kr/app/id6803343113)
+- 2026-08 계산기+ Pro [앱 개발]: 비밀 메모장을 담은 계산기 앱입니다. App Store와 Google Play에서 만날 수 있습니다. (https://apps.apple.com/kr/app/id6803343113 https://play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc)
 - 2026-10 드래그해제우클릭프리 [브라우저 확장 프로그램]: 막힌 우클릭·드래그·복사를 한 번에 해제하고, 페이지 캡처와 텍스트 추출까지 지원하는 확장 프로그램입니다. (https://chromewebstore.google.com/detail/dragfree-rightclick-enabl/pkdjonbillembbbggaimhjdmegbfidmh https://microsoftedge.microsoft.com/addons/detail/coejnfocchopmmangoolkebnoeeklmfb https://store.whale.naver.com/detail/fljhadofllifmfdifjbomfiljemgebol https://addons.mozilla.org/ko/firefox/addon/dragfree-rightclick/ https://addons.opera.com/ko/extensions/details/dragfree-rightclick-enable-right-click/)
-- 2026-11 하수구막힘·누수탐지 [앱 개발]: 막힘·누수 문제와 지역을 고르면 전화 상담으로 연결하는 설비업체 앱입니다. App Store(아래 버튼)와 Google Play에서 만날 수 있습니다. Google Play: play.google.com/store/apps/details?id=com.thebluehomecare.drainleak (https://apps.apple.com/kr/app/id6832024768)
+- 2026-11 하수구막힘·누수탐지 [앱 개발]: 막힘·누수 문제와 지역을 고르면 전화 상담으로 연결하는 설비업체 앱입니다. App Store와 Google Play에서 만날 수 있습니다. (https://apps.apple.com/kr/app/id6832024768 https://play.google.com/store/apps/details?id=com.thebluehomecare.drainleak)
 
 ## 자주 묻는 질문
 **Q. Auraq(오라크)는 어떤 회사인가요?**
