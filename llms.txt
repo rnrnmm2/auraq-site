@@ -26,6 +26,7 @@
 - 2026-08 계산기+ Pro [앱 개발]: 비밀 메모장을 담은 계산기 앱입니다. App Store와 Google Play에서 만날 수 있습니다. (https://apps.apple.com/kr/app/id6803343113 https://play.google.com/store/apps/details?id=com.rnrnmm.stealthcalc)
 - 2026-10 드래그해제우클릭프리 [브라우저 확장 프로그램]: 막힌 우클릭·드래그·복사를 한 번에 해제하고, 페이지 캡처와 텍스트 추출까지 지원하는 확장 프로그램입니다. (https://chromewebstore.google.com/detail/dragfree-rightclick-enabl/pkdjonbillembbbggaimhjdmegbfidmh https://microsoftedge.microsoft.com/addons/detail/coejnfocchopmmangoolkebnoeeklmfb https://store.whale.naver.com/detail/fljhadofllifmfdifjbomfiljemgebol https://addons.mozilla.org/ko/firefox/addon/dragfree-rightclick/ https://addons.opera.com/ko/extensions/details/dragfree-rightclick-enable-right-click/)
 - 2026-11 하수구막힘·누수탐지 [앱 개발]: 막힘·누수 문제와 지역을 고르면 전화 상담으로 연결하는 설비업체 앱입니다. App Store와 Google Play에서 만날 수 있습니다. (https://apps.apple.com/kr/app/id6832024768 https://play.google.com/store/apps/details?id=com.thebluehomecare.drainleak)
+- 2026-11 하수구막힘 진단 (토스 미니앱) [앱 개발]: 토스 미니앱. 상황별 증상을 고르면 배관 청소 필요도, 누수 의심도, 동파 위험도를 알려주고 전화 상담으로 연결하는 자가진단 앱입니다.
 
 ## 자주 묻는 질문
 **Q. Auraq(오라크)는 어떤 회사인가요?**
