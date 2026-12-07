@@ -36,6 +36,7 @@
 - 2026-09 디스크 볼륨 ID 변경기 [PC 프로그램]: 드라이브(C:, D:, USB 등)의 볼륨 ID(일련번호)를 원하는 값으로 바꾸는 Windows용 프로그램입니다. 변경 기록이 남아 원래 값으로 되돌릴 수 있습니다. (https://drive.google.com/uc?export=download&id=1qN6r_y_igU88DVbBkB3CrypDJDX_SZKI)
 - 2026-09 내부IP변경기 [PC 프로그램]: 공유기 안에서 쓰는 내부 IP를 클릭 한 번으로 바꾸는 Windows용 프로그램입니다. 자주 쓰는 IP 저장과 자동 IP 복구를 지원합니다. (https://drive.google.com/uc?export=download&id=1hc2uJbw6hI7b2f2-mXuigQVfzI8366Dg)
 - 2026-09 MAC 변경기 [PC 프로그램]: 네트워크 어댑터의 MAC 주소를 직접 입력하거나 무작위로 바꾸는 Windows용 프로그램입니다. 원래 주소 복원과 프리셋 저장을 지원합니다. (https://drive.google.com/uc?export=download&id=122ejL17JhgU-4xeeFVMuImYSDPZMw8ls)
+- 2026-12 걸렸다봇 (카카오톡 챗봇) [챗봇 개발]: 단톡방에서 벌칙 대상을 정하는 카카오톡 게임 챗봇을 출시했습니다. 사다리·주사위·핀볼·업다운·동물달리기·초성게임 등 11가지 게임을 즐길 수 있습니다. (https://pf.kakao.com/_MKieX)
 
 ## 자주 묻는 질문
 **Q. Auraq(오라크)는 어떤 회사인가요?**
