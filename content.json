@@ -889,6 +889,45 @@
           "desc": "단톡방에서 벌칙 대상을 정하는 카카오톡 게임 챗봇을 출시했습니다. 사다리·주사위·핀볼·업다운·동물달리기·초성게임 등 11가지 게임을 즐길 수 있습니다."
         }
       }
+    },
+    {
+      "date": "2026-12",
+      "image": "assets/uploads/1796693875741.jpg",
+      "link": "https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Jelly-Light.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Jelly-Regular.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Jelly-Bold.zip",
+      "public": true,
+      "tx": {
+        "ko": {
+          "title": "오라크젤리체 (무료 글꼴)",
+          "category": "폰트 · 무료 배포",
+          "desc": "획 끝이 통통하고 말랑한 귀여운 글꼴입니다. 제목, 썸네일, 영상 자막에 잘 어울립니다.\nLight · Regular · Bold 3가지 굵기, TTF·OTF 제공. 개인·상업적 이용 모두 무료입니다. (글꼴 파일 판매·수정 배포는 금지)"
+        }
+      }
+    },
+    {
+      "date": "2026-12",
+      "image": "assets/uploads/1796693875835.jpg",
+      "link": "https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Pebble-Light.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Pebble-Regular.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Pebble-Bold.zip",
+      "public": true,
+      "tx": {
+        "ko": {
+          "title": "오라크조약돌체 (무료 글꼴)",
+          "category": "폰트 · 무료 배포",
+          "desc": "조약돌처럼 동글동글해 편하게 읽히는 글꼴입니다. 문서, 웹, 앱에 두루 쓰기 좋습니다.\nLight · Regular · Bold 3가지 굵기, TTF·OTF 제공. 개인·상업적 이용 모두 무료입니다. (글꼴 파일 판매·수정 배포는 금지)"
+        }
+      }
+    },
+    {
+      "date": "2026-12",
+      "image": "assets/uploads/1796693861861.jpg",
+      "link": "https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Marshmallow-Light.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Marshmallow-Regular.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Marshmallow-Bold.zip",
+      "public": true,
+      "tx": {
+        "ko": {
+          "title": "오라크마시멜로체 (무료 글꼴)",
+          "category": "폰트 · 무료 배포",
+          "desc": "가늘고 아기자기하며 하트 포인트가 있는 글꼴입니다. 카드, 다이어리, 감성 문구에 어울립니다.\nLight · Regular · Bold 3가지 굵기, TTF·OTF 제공. 개인·상업적 이용 모두 무료입니다. (글꼴 파일 판매·수정 배포는 금지)"
+        }
+      }
     }
   ]
 }

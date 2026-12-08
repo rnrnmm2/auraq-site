@@ -37,6 +37,9 @@
 - 2026-09 내부IP변경기 [PC 프로그램]: 공유기 안에서 쓰는 내부 IP를 클릭 한 번으로 바꾸는 Windows용 프로그램입니다. 자주 쓰는 IP 저장과 자동 IP 복구를 지원합니다. (https://drive.google.com/uc?export=download&id=1hc2uJbw6hI7b2f2-mXuigQVfzI8366Dg)
 - 2026-09 MAC 변경기 [PC 프로그램]: 네트워크 어댑터의 MAC 주소를 직접 입력하거나 무작위로 바꾸는 Windows용 프로그램입니다. 원래 주소 복원과 프리셋 저장을 지원합니다. (https://drive.google.com/uc?export=download&id=122ejL17JhgU-4xeeFVMuImYSDPZMw8ls)
 - 2026-12 걸렸다봇 (카카오톡 챗봇) [챗봇 개발]: 단톡방에서 벌칙 대상을 정하는 카카오톡 게임 챗봇을 출시했습니다. 사다리·주사위·핀볼·업다운·동물달리기·초성게임 등 11가지 게임을 즐길 수 있습니다. (https://pf.kakao.com/_MKieX)
+- 2026-12 오라크젤리체 (무료 글꼴) [폰트 · 무료 배포]: 획 끝이 통통하고 말랑한 귀여운 글꼴입니다. 제목, 썸네일, 영상 자막에 잘 어울립니다. Light · Regular · Bold 3가지 굵기, TTF·OTF 제공. 개인·상업적 이용 모두 무료입니다. (글꼴 파일 판매·수정 배포는 금지) (https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Jelly-Light.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Jelly-Regular.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Jelly-Bold.zip)
+- 2026-12 오라크조약돌체 (무료 글꼴) [폰트 · 무료 배포]: 조약돌처럼 동글동글해 편하게 읽히는 글꼴입니다. 문서, 웹, 앱에 두루 쓰기 좋습니다. Light · Regular · Bold 3가지 굵기, TTF·OTF 제공. 개인·상업적 이용 모두 무료입니다. (글꼴 파일 판매·수정 배포는 금지) (https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Pebble-Light.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Pebble-Regular.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Pebble-Bold.zip)
+- 2026-12 오라크마시멜로체 (무료 글꼴) [폰트 · 무료 배포]: 가늘고 아기자기하며 하트 포인트가 있는 글꼴입니다. 카드, 다이어리, 감성 문구에 어울립니다. Light · Regular · Bold 3가지 굵기, TTF·OTF 제공. 개인·상업적 이용 모두 무료입니다. (글꼴 파일 판매·수정 배포는 금지) (https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Marshmallow-Light.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Marshmallow-Regular.zip https://rnrnmm2.github.io/auraq-site/downloads/fonts/AuraQ-Marshmallow-Bold.zip)
 
 ## 자주 묻는 질문
 **Q. Auraq(오라크)는 어떤 회사인가요?**
