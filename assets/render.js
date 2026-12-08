@@ -107,7 +107,8 @@
     var urls = String(link || '').split(/\s+/).filter(Boolean);
     var a = urls.map(function (url) {
       var host = (url.split('/')[2] || url);
-      return '<a class="more" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(host === 'drive.google.com' ? download : urls.length > 1 ? STORES[host] || host : more) + ' ' + ICON.arrow + '</a>';
+      var font = url.match(/-(Light|Regular|Bold)\.zip$/); // 글꼴 파일: 굵기 이름을 붙인 다운로드 버튼
+      return '<a class="more" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(font ? font[1] + ' ' + download : host === 'drive.google.com' ? download : urls.length > 1 ? STORES[host] || host : more) + ' ' + ICON.arrow + '</a>';
     }).join('');
     return urls.length > 1 ? '<div class="work-links">' + a + '</div>' : a;
   }
