@@ -108,7 +108,9 @@
     var a = urls.map(function (url) {
       var host = (url.split('/')[2] || url);
       var font = url.match(/-(Light|Regular|Bold)\.zip$/); // 글꼴 파일: 굵기 이름을 붙인 다운로드 버튼
-      return '<a class="more" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(font ? font[1] + ' ' + download : host === 'drive.google.com' ? download : urls.length > 1 ? STORES[host] || host : more) + ' ' + ICON.arrow + '</a>';
+      var os = url.match(/-(win\.exe|mac-arm64\.dmg|mac-x64\.dmg)$/); // PC 프로그램: Windows·Mac 따로 다운로드 버튼
+      var osName = os ? { 'win.exe': 'Windows', 'mac-arm64.dmg': 'Mac (Apple)', 'mac-x64.dmg': 'Mac (Intel)' }[os[1]] : '';
+      return '<a class="more" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(osName ? osName + ' ' + download : font ? font[1] + ' ' + download : host === 'drive.google.com' ? download : urls.length > 1 ? STORES[host] || host : more) + ' ' + ICON.arrow + '</a>';
     }).join('');
     return urls.length > 1 ? '<div class="work-links">' + a + '</div>' : a;
   }
