@@ -44,6 +44,8 @@
 - 2026-12 File Box (텔레그램 미니앱) [텔레그램 미니앱]: 텔레그램 안에서 쓰는 올인원 파일 도구입니다. 파일 변환, PDF 병합·분할, 이미지 편집, 글자 추출(OCR), 압축, QR코드를 지원하며 파일은 서버로 보내지 않고 기기에서 처리합니다. (https://t.me/allinone_filebox_bot/files)
 - 2026-12 채널 운영 매니저 (텔레그램 미니앱) [텔레그램 미니앱]: 텔레그램 채널 운영을 자동화하는 미니앱입니다. 예약·반복 발송, 자동 삭제, 발송 후 고정, RSS·사이트 변경 감시, 구독자 통계를 지원합니다. (https://t.me/chmanager_kr_bot/manager)
 - 2026-12 Work Tools 업무도구 (ChatGPT 앱) [ChatGPT 앱]: ChatGPT 안에서 표 변환, 페이지 변경 확인, 웹훅 전송, 일정 알림 파일(.ics) 만들기를 처리하는 업무 도구 앱입니다. 현재 OpenAI 심사 중입니다.
+- 2026-12 MCP·API 통합관리 (Windows · Mac) [PC 프로그램]: Claude Desktop·Cursor 등 여러 AI 앱의 MCP 서버를 한곳에서 보고 켜고 끄며, API 요청 테스트와 API 키·토큰 관리까지 지원하는 Windows·Mac 프로그램입니다. 키는 내 PC에 암호화해 저장합니다. 무료로 쓸 수 있고 일부 기능은 Pro 라이선스로 제공됩니다. (https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/MCP-API-Box-win.exe https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/MCP-API-Box-mac-arm64.dmg https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/MCP-API-Box-mac-x64.dmg)
+- 2026-12 원클릭 PC자동화 (Windows · Mac) [PC 프로그램]: 폴더 정리·이름 변경·백업, 엑셀·PDF 처리, 매크로(녹화), 웹사이트 모니터링, 자동완성까지 반복하는 PC 작업을 한 번 설정해 자동 실행하는 Windows·Mac 프로그램입니다. 서버 없이 내 PC 안에서만 동작합니다. 무료로 쓸 수 있고 일부 기능은 Pro 라이선스로 제공됩니다. (https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/OneClick-PC-Auto-win.exe https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/OneClick-PC-Auto-mac-arm64.dmg https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/OneClick-PC-Auto-mac-x64.dmg)
 
 ## 자주 묻는 질문
 **Q. Auraq(오라크)는 어떤 회사인가요?**
