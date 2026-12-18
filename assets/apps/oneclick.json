@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "page": "https://github.com/rnrnmm2/auraq-site/releases/tag/apps-v1.1",
+  "win": {
+    "url": "https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.1/OneClick-PC-Auto-win.exe",
+    "sha256": "3ec243318e5f8ea32b3fbdea1fcc5458fbb7566fc208f8462934b35d29639a5b",
+    "size": 74713804
+  }
+}

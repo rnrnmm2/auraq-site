@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "page": "https://github.com/rnrnmm2/auraq-site/releases/tag/apps-v1.1",
+  "win": {
+    "url": "https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.1/MCP-API-Box-win.exe",
+    "sha256": "966942fea6bb524499ac0337ed4e812862007c5070ad3959b0274fbe51ef7cfa",
+    "size": 74464630
+  }
+}
