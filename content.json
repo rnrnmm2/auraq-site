@@ -984,26 +984,26 @@
     {
       "date": "2026-12",
       "image": "assets/uploads/1797576825621.jpg",
-      "link": "https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.1/MCP-API-Box-win.exe https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/MCP-API-Box-mac-arm64.dmg https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/MCP-API-Box-mac-x64.dmg",
+      "link": "https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.1/MCP-API-Box-win.exe https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/MCP-API-Box-mac-arm64.dmg https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/MCP-API-Box-mac-x64.dmg https://octagonal-fight-586.notion.site/Auraq-442a6ed869d780f9b2dbf9dffb17781e#refund",
       "public": true,
       "tx": {
         "ko": {
           "title": "MCP·API 통합관리 (Windows · Mac)",
           "category": "PC 프로그램",
-          "desc": "Claude Desktop·Cursor 등 여러 AI 앱의 MCP 서버를 한곳에서 보고 켜고 끄며, API 요청 테스트와 API 키·토큰 관리까지 지원하는 Windows·Mac 프로그램입니다. 키는 내 PC에 암호화해 저장합니다. 무료로 쓸 수 있고 일부 기능은 Pro 라이선스로 제공됩니다."
+          "desc": "Claude Desktop·Cursor 등 여러 AI 앱의 MCP 서버를 한곳에서 보고 켜고 끄며, API 요청 테스트와 API 키·토큰 관리까지 지원하는 Windows·Mac 프로그램입니다. 키는 내 PC에 암호화해 저장합니다. 무료로 쓸 수 있고 일부 기능은 Pro 라이선스로 제공됩니다.\nPro 라이선스 ₩15,000 (1회 결제, PC 1대) · 원클릭 PC자동화와 묶음 ₩19,900"
         }
       }
     },
     {
       "date": "2026-12",
       "image": "assets/uploads/1797576828047.jpg",
-      "link": "https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.1/OneClick-PC-Auto-win.exe https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/OneClick-PC-Auto-mac-arm64.dmg https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/OneClick-PC-Auto-mac-x64.dmg",
+      "link": "https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.1/OneClick-PC-Auto-win.exe https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/OneClick-PC-Auto-mac-arm64.dmg https://github.com/rnrnmm2/auraq-site/releases/download/apps-v1.0/OneClick-PC-Auto-mac-x64.dmg https://octagonal-fight-586.notion.site/Auraq-442a6ed869d780f9b2dbf9dffb17781e#refund",
       "public": true,
       "tx": {
         "ko": {
           "title": "원클릭 PC자동화 (Windows · Mac)",
           "category": "PC 프로그램",
-          "desc": "폴더 정리·이름 변경·백업, 엑셀·PDF 처리, 매크로(녹화), 웹사이트 모니터링, 자동완성까지 반복하는 PC 작업을 한 번 설정해 자동 실행하는 Windows·Mac 프로그램입니다. 서버 없이 내 PC 안에서만 동작합니다. 무료로 쓸 수 있고 일부 기능은 Pro 라이선스로 제공됩니다."
+          "desc": "폴더 정리·이름 변경·백업, 엑셀·PDF 처리, 매크로(녹화), 웹사이트 모니터링, 자동완성까지 반복하는 PC 작업을 한 번 설정해 자동 실행하는 Windows·Mac 프로그램입니다. 서버 없이 내 PC 안에서만 동작합니다. 무료로 쓸 수 있고 일부 기능은 Pro 라이선스로 제공됩니다.\nPro 라이선스 ₩9,900 (1회 결제, PC 1대) · MCP·API 통합관리와 묶음 ₩19,900"
         }
       }
     }
