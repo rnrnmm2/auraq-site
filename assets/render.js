@@ -34,11 +34,11 @@
   var relPrefix = function (code) { return code === 'ko' ? '' : '../'; };  // 현재 페이지에서 사이트 루트까지
 
   var UI = {
-    ko: { skip: '본문 바로가기', menuOpen: '메뉴 열기', menuClose: '메뉴 닫기', nav: { about: '소개', services: '사업 영역', portfolio: '포트폴리오', faq: 'FAQ', contact: '문의' }, mainMenu: '주요 메뉴', home: '홈', themeLabel: '화면 모드', theme: { system: '시스템', dark: '다크', light: '라이트' }, langLabel: '언어', faqTitle: '자주 묻는 질문', more: '자세히 보기', download: '다운로드', f: { address: '주소', company: '상호', ceo: '대표', bizNo: '사업자등록번호', mailOrder: '통신판매업 신고번호', email: '이메일' }, policyNav: '약관 및 정책', privacy: '개인정보 처리방침', terms: '이용약관', symbolAlt: '브랜드 심볼', logoAlt: '로고' },
-    en: { skip: 'Skip to content', menuOpen: 'Open menu', menuClose: 'Close menu', nav: { about: 'About', services: 'Business', portfolio: 'Portfolio', faq: 'FAQ', contact: 'Contact' }, mainMenu: 'Main menu', home: 'Home', themeLabel: 'Display mode', theme: { system: 'System', dark: 'Dark', light: 'Light' }, langLabel: 'Language', faqTitle: 'Frequently Asked Questions', more: 'Learn more', download: 'Download', f: { address: 'Address', company: 'Company', ceo: 'CEO', bizNo: 'Business Reg. No.', mailOrder: 'Mail-order Business Report No.', email: 'Email' }, policyNav: 'Terms and policies', privacy: 'Privacy Policy (Korean)', terms: 'Terms of Use (Korean)', symbolAlt: 'brand symbol', logoAlt: 'logo' },
-    ja: { skip: '本文へ移動', menuOpen: 'メニューを開く', menuClose: 'メニューを閉じる', nav: { about: '紹介', services: '事業領域', portfolio: 'ポートフォリオ', faq: 'FAQ', contact: 'お問い合わせ' }, mainMenu: 'メインメニュー', home: 'ホーム', themeLabel: '表示モード', theme: { system: 'システム', dark: 'ダーク', light: 'ライト' }, langLabel: '言語', faqTitle: 'よくある質問', more: '詳しく見る', download: 'ダウンロード', f: { address: '所在地', company: '商号', ceo: '代表者', bizNo: '事業者登録番号', mailOrder: '通信販売業申告番号', email: 'メール' }, policyNav: '規約とポリシー', privacy: 'プライバシーポリシー(韓国語)', terms: '利用規約(韓国語)', symbolAlt: 'ブランドシンボル', logoAlt: 'ロゴ' },
-    zh: { skip: '跳到正文', menuOpen: '打开菜单', menuClose: '关闭菜单', nav: { about: '简介', services: '业务领域', portfolio: '作品集', faq: 'FAQ', contact: '联系' }, mainMenu: '主菜单', home: '首页', themeLabel: '显示模式', theme: { system: '系统', dark: '深色', light: '浅色' }, langLabel: '语言', faqTitle: '常见问题', more: '了解更多', download: '下载', f: { address: '地址', company: '公司名称', ceo: '代表', bizNo: '事业者登记号码', mailOrder: '通信销售业申报号码', email: '邮箱' }, policyNav: '条款与政策', privacy: '隐私政策(韩语)', terms: '使用条款(韩语)', symbolAlt: '品牌标志', logoAlt: '标志' },
-    es: { skip: 'Saltar al contenido', menuOpen: 'Abrir menú', menuClose: 'Cerrar menú', nav: { about: 'Nosotros', services: 'Negocios', portfolio: 'Portafolio', faq: 'FAQ', contact: 'Contacto' }, mainMenu: 'Menú principal', home: 'Inicio', themeLabel: 'Modo de pantalla', theme: { system: 'Sistema', dark: 'Oscuro', light: 'Claro' }, langLabel: 'Idioma', faqTitle: 'Preguntas frecuentes', more: 'Más información', download: 'Descargar', f: { address: 'Dirección', company: 'Razón social', ceo: 'Representante', bizNo: 'N.º de registro empresarial', mailOrder: 'N.º de venta por correspondencia', email: 'Correo' }, policyNav: 'Términos y políticas', privacy: 'Política de privacidad (coreano)', terms: 'Términos de uso (coreano)', symbolAlt: 'símbolo de la marca', logoAlt: 'logotipo' }
+    ko: { skip: '본문 바로가기', menuOpen: '메뉴 열기', menuClose: '메뉴 닫기', nav: { about: '소개', services: '사업 영역', portfolio: '포트폴리오', history: '연혁', faq: 'FAQ', contact: '문의' }, historyTitle: '연혁', mainMenu: '주요 메뉴', home: '홈', themeLabel: '화면 모드', theme: { system: '시스템', dark: '다크', light: '라이트' }, langLabel: '언어', faqTitle: '자주 묻는 질문', more: '자세히 보기', download: '다운로드', f: { address: '주소', company: '상호', ceo: '대표', bizNo: '사업자등록번호', mailOrder: '통신판매업 신고번호', email: '이메일' }, policyNav: '약관 및 정책', privacy: '개인정보 처리방침', terms: '이용약관', symbolAlt: '브랜드 심볼', logoAlt: '로고' },
+    en: { skip: 'Skip to content', menuOpen: 'Open menu', menuClose: 'Close menu', nav: { about: 'About', services: 'Business', portfolio: 'Portfolio', history: 'History', faq: 'FAQ', contact: 'Contact' }, historyTitle: 'History', mainMenu: 'Main menu', home: 'Home', themeLabel: 'Display mode', theme: { system: 'System', dark: 'Dark', light: 'Light' }, langLabel: 'Language', faqTitle: 'Frequently Asked Questions', more: 'Learn more', download: 'Download', f: { address: 'Address', company: 'Company', ceo: 'CEO', bizNo: 'Business Reg. No.', mailOrder: 'Mail-order Business Report No.', email: 'Email' }, policyNav: 'Terms and policies', privacy: 'Privacy Policy (Korean)', terms: 'Terms of Use (Korean)', symbolAlt: 'brand symbol', logoAlt: 'logo' },
+    ja: { skip: '本文へ移動', menuOpen: 'メニューを開く', menuClose: 'メニューを閉じる', nav: { about: '紹介', services: '事業領域', portfolio: 'ポートフォリオ', history: '沿革', faq: 'FAQ', contact: 'お問い合わせ' }, historyTitle: '沿革', mainMenu: 'メインメニュー', home: 'ホーム', themeLabel: '表示モード', theme: { system: 'システム', dark: 'ダーク', light: 'ライト' }, langLabel: '言語', faqTitle: 'よくある質問', more: '詳しく見る', download: 'ダウンロード', f: { address: '所在地', company: '商号', ceo: '代表者', bizNo: '事業者登録番号', mailOrder: '通信販売業申告番号', email: 'メール' }, policyNav: '規約とポリシー', privacy: 'プライバシーポリシー(韓国語)', terms: '利用規約(韓国語)', symbolAlt: 'ブランドシンボル', logoAlt: 'ロゴ' },
+    zh: { skip: '跳到正文', menuOpen: '打开菜单', menuClose: '关闭菜单', nav: { about: '简介', services: '业务领域', portfolio: '作品集', history: '沿革', faq: 'FAQ', contact: '联系' }, historyTitle: '沿革', mainMenu: '主菜单', home: '首页', themeLabel: '显示模式', theme: { system: '系统', dark: '深色', light: '浅色' }, langLabel: '语言', faqTitle: '常见问题', more: '了解更多', download: '下载', f: { address: '地址', company: '公司名称', ceo: '代表', bizNo: '事业者登记号码', mailOrder: '通信销售业申报号码', email: '邮箱' }, policyNav: '条款与政策', privacy: '隐私政策(韩语)', terms: '使用条款(韩语)', symbolAlt: '品牌标志', logoAlt: '标志' },
+    es: { skip: 'Saltar al contenido', menuOpen: 'Abrir menú', menuClose: 'Cerrar menú', nav: { about: 'Nosotros', services: 'Negocios', portfolio: 'Portafolio', history: 'Historia', faq: 'FAQ', contact: 'Contacto' }, historyTitle: 'Historia', mainMenu: 'Menú principal', home: 'Inicio', themeLabel: 'Modo de pantalla', theme: { system: 'Sistema', dark: 'Oscuro', light: 'Claro' }, langLabel: 'Idioma', faqTitle: 'Preguntas frecuentes', more: 'Más información', download: 'Descargar', f: { address: 'Dirección', company: 'Razón social', ceo: 'Representante', bizNo: 'N.º de registro empresarial', mailOrder: 'N.º de venta por correspondencia', email: 'Correo' }, policyNav: 'Términos y políticas', privacy: 'Política de privacidad (coreano)', terms: 'Términos de uso (coreano)', symbolAlt: 'símbolo de la marca', logoAlt: 'logotipo' }
   };
 
   var LEGAL = {
@@ -78,6 +78,8 @@
     });
     c.portfolio = c.portfolio || [];
     c.portfolio.forEach(function (p) { p.tx = p.tx || {}; });
+    c.history = c.history || [];
+    c.history.forEach(function (p) { p.tx = p.tx || {}; });
     return c;
   }
 
@@ -95,11 +97,17 @@
       faq: (l.faq && l.faq.length) ? l.faq : ko.faq
     };
   }
-  function works(c, lang) {
-    return (c.portfolio || []).filter(function (p) { return p.public !== false; }).map(function (p) {
-      var t = p.tx || {}, k = t.ko || {}, l = t[lang] || {};
-      return { date: p.date, image: p.image, link: p.link, title: l.title || k.title || '', category: l.category || k.category || '', desc: l.desc || k.desc || '' };
-    });
+  function works(c, lang, key) {
+    return (c[key || 'portfolio'] || []).map(function (p, i) { return { p: p, i: i }; })
+      .filter(function (o) { return o.p.public !== false; })
+      .sort(function (a, b) {
+        var x = String(a.p.date || ''), y = String(b.p.date || '');
+        return x === y ? b.i - a.i : (x < y ? 1 : -1);
+      })
+      .map(function (o) {
+        var p = o.p, t = p.tx || {}, k = t.ko || {}, l = t[lang] || {};
+        return { date: p.date, image: p.image, link: p.link, title: l.title || k.title || '', category: l.category || k.category || '', desc: l.desc || k.desc || '' };
+      });
   }
   // 링크 칸에 주소를 띄어쓰기로 여러 개 넣으면 스토어 이름 버튼으로 나눠 보여 줌
   var STORES = { 'chromewebstore.google.com': 'Chrome', 'microsoftedge.microsoft.com': 'Edge', 'store.whale.naver.com': 'Whale', 'addons.mozilla.org': 'Firefox', 'addons.opera.com': 'Opera', 'apps.apple.com': 'App Store', 'play.google.com': 'Google Play' };
@@ -253,6 +261,7 @@
     var u = UI[lang], t = tx(c, lang), p = o.home ? '' : 'index.html';
     var links = [[u.nav.about, '#about'], [u.nav.services, '#services']];
     if (works(c, lang).length) links.push([u.nav.portfolio, '#portfolio']);
+    if (works(c, lang, 'history').length) links.push([u.nav.history, '#history']);
     if (t.faq.length) links.push([u.nav.faq, '#faq']);
     links.push([u.nav.contact, '#contact']);
     return '<a class="skip" href="#main">' + esc(u.skip) + '</a>\n' +
@@ -309,6 +318,13 @@
           '</div></article>';
       }).join('\n') + '</div></div></section>' : '';
 
+    var hs = works(c, lang, 'history');
+    var history = hs.length ? '<section class="section" id="history"><div class="wrap narrow">' +
+      '<header class="sec-head reveal"><p class="eyebrow">History</p><h2>' + esc(u.historyTitle) + '</h2></header>' +
+      '<ol class="timeline reveal">' + hs.map(function (w) {
+        return '<li><time datetime="' + esc(w.date) + '">' + esc(w.date) + '</time><div><h3>' + esc(w.title) + '</h3>' + (w.desc ? '<p>' + br(w.desc) + '</p>' : '') + '</div></li>';
+      }).join('\n') + '</ol></div></section>' : '';
+
     var faqs = t.faq.filter(function (f) { return f.q && f.a; });
     var faq = faqs.length ? '<section class="section" id="faq"><div class="wrap narrow">' +
       '<header class="sec-head reveal"><p class="eyebrow">FAQ</p><h2>' + esc(u.faqTitle) + '</h2></header>' +
@@ -353,7 +369,7 @@
       '<section class="section alt" id="services"><div class="wrap">' +
       '<header class="sec-head reveal"><p class="eyebrow">Business</p><h2>' + esc(a.servicesTitle) + '</h2><p class="sub">' + br(a.servicesDesc) + '</p></header>' +
       '<div class="grid two">' + services + '</div></div></section>\n' +
-      portfolio + '\n' + faq + '\n' +
+      portfolio + '\n' + history + '\n' + faq + '\n' +
 
       '<section class="section" id="contact"><div class="wrap narrow">' +
       '<div class="card contact reveal"><p class="eyebrow">Contact</p><h2>' + esc(a.contactTitle) + '</h2><p>' + br(a.contactDesc) + '</p>' +
@@ -414,6 +430,12 @@
     if (ws.length) {
       L.push('## 포트폴리오');
       ws.forEach(function (w) { L.push('- ' + (w.date ? w.date + ' ' : '') + w.title + (w.category ? ' [' + w.category + ']' : '') + ': ' + one(w.desc) + (w.link ? ' (' + w.link + ')' : '')); });
+      L.push('');
+    }
+    var hs = works(c, 'ko', 'history');
+    if (hs.length) {
+      L.push('## 연혁');
+      hs.forEach(function (w) { L.push('- ' + w.date + ' ' + w.title + (w.desc ? ': ' + one(w.desc) : '')); });
       L.push('');
     }
     var faqs = t.faq.filter(function (f) { return f.q && f.a; });

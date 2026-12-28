@@ -268,3 +268,12 @@ html[lang^="ja"] body, html[lang^="zh"] body { word-break: normal; line-break: s
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .btn:hover { transform: none; }
 }
+
+/* 연혁 타임라인 */
+.timeline { list-style: none; margin: 0; padding: 0 0 0 22px; border-left: 2px solid var(--line-strong); display: grid; gap: 28px; }
+.timeline li { position: relative; display: grid; grid-template-columns: 96px 1fr; gap: 18px; }
+.timeline li::before { content: ''; position: absolute; left: -29px; top: .45em; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--glow); }
+.timeline time { color: var(--accent-text); font-weight: 700; font-size: .95rem; }
+.timeline h3 { font-size: 1.1rem; letter-spacing: -.02em; margin: 0 0 4px; }
+.timeline p { margin: 0; color: var(--muted); font-size: .96rem; }
+@media (max-width: 560px) { .timeline li { grid-template-columns: 1fr; gap: 4px; } }

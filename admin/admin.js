@@ -301,7 +301,7 @@
     app.append(cs);
 
     var inLang = function (it) { return it.tx[cur] || (it.tx[cur] = {}); };
-    var cp = card('7. 포트폴리오 · 연혁', '했던 일을 날짜순으로 올리는 칸입니다. 날짜·링크·이미지·공개 여부는 모든 언어 공통이고, 제목·분류·설명은 선택한 언어(' + curLabel + ')로 따로 씁니다. ‘공개’를 켠 항목이 하나라도 있어야 사이트에 포트폴리오 섹션이 나타납니다.');
+    var cp = card('7. 포트폴리오', '했던 일을 올리는 칸입니다. 사이트에는 날짜가 최신인 것이 맨 위로 보입니다(올리는 순서와 상관없음). 날짜·링크·이미지·공개 여부는 모든 언어 공통이고, 제목·분류·설명은 선택한 언어(' + curLabel + ')로 따로 씁니다. ‘공개’를 켠 항목이 하나라도 있어야 사이트에 포트폴리오 섹션이 나타납니다.');
     cp.append(listEditor({ path: 'c.portfolio', addLabel: '작업물 추가',
       label: function (it) {
         var t = (it.tx[cur] && it.tx[cur].title) || (it.tx.ko && it.tx.ko.title) || '(제목 없음)';
@@ -310,10 +310,23 @@
       badge: function (it) { return (it.public === false ? '비공개' : '공개') + ((it.tx[cur] && it.tx[cur].title) ? '' : ' · ' + curLabel + ' 번역 없음'); },
       blank: function () { return { date: new Date().toISOString().slice(0, 7), image: '', link: '', public: true, tx: {} }; },
       fields: [{ key: 'public', l: '사이트에 공개 (모든 언어)', t: 'check' }, { key: 'date', l: '날짜 (예: 2025-03)' },
-        { key: 'title', l: '제목 (' + curLabel + ')', of: inLang }, { key: 'category', l: '분류 (' + curLabel + ') 예: 앱 개발, 연혁', of: inLang },
+        { key: 'title', l: '제목 (' + curLabel + ')', of: inLang }, { key: 'category', l: '분류 (' + curLabel + ') 예: 앱 개발, PC 프로그램', of: inLang },
         { key: 'desc', l: '설명 (' + curLabel + ')', t: 'area', rows: 3, of: inLang },
         { key: 'link', l: '링크 (선택, 여러 개는 띄어쓰기로 구분)' }, { key: 'image', l: '이미지 (선택, 자동으로 줄여서 올립니다)', t: 'image' }] }));
     app.append(cp);
+
+    var ch = card('7-1. 연혁', '회사의 주요 이력을 올리는 칸입니다(포트폴리오와 별도 섹션). 날짜가 최신인 것이 맨 위로 보입니다. ‘공개’를 켠 항목이 하나라도 있어야 사이트에 연혁 섹션이 나타납니다.');
+    ch.append(listEditor({ path: 'c.history', addLabel: '연혁 추가',
+      label: function (it) {
+        var t = (it.tx[cur] && it.tx[cur].title) || (it.tx.ko && it.tx.ko.title) || '(제목 없음)';
+        return (it.date ? it.date + ' · ' : '') + t;
+      },
+      badge: function (it) { return (it.public === false ? '비공개' : '공개') + ((it.tx[cur] && it.tx[cur].title) ? '' : ' · ' + curLabel + ' 번역 없음'); },
+      blank: function () { return { date: new Date().toISOString().slice(0, 7), public: true, tx: {} }; },
+      fields: [{ key: 'public', l: '사이트에 공개 (모든 언어)', t: 'check' }, { key: 'date', l: '날짜 (예: 2025-03)' },
+        { key: 'title', l: '제목 (' + curLabel + ')', of: inLang },
+        { key: 'desc', l: '설명 (' + curLabel + ', 선택)', t: 'area', rows: 3, of: inLang }] }));
+    app.append(ch);
 
     var cf = card('8. 자주 묻는 질문 (FAQ) (' + curLabel + ')', 'AI 답변·검색에 직접 인용되기 좋은 칸입니다. 화면에 보이는 내용 그대로 검색용 데이터(FAQ 스키마)에도 들어갑니다. 언어마다 따로 편집합니다.');
     cf.append(listEditor({ path: P + 'faq', addLabel: '질문 추가',
